@@ -1,6 +1,6 @@
 {
   "schema": "alia-june.public-research-index.v1",
-  "snapshot_date": "2026-11-28",
+  "snapshot_date": "2026-11-29",
   "owner": "alia-june",
   "scope": "Public repository entry points only; private repositories, credentials, personal preservation data and unpublished work are excluded.",
   "coverage": "Curated index of the public repositories and their principal published entry points. Not an exhaustive enumeration of every file, branch, release or commit.",
@@ -94,8 +94,8 @@
           "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/blue-prints/gates/README.md"
         }
       ],
-      "source_commit": "fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae",
-      "source_checked_on": "2026-11-28"
+      "source_commit": "646aa928c8ea77dd19efa8647019ad35122f91f7",
+      "source_checked_on": "2026-11-29"
     },
     {
       "repository": "alia-june/xOSG-prototype",
@@ -195,7 +195,7 @@
           "url": "https://github.com/alia-june/xOSG-prototype/blob/main/governed-microserver-transmigration/README.md"
         },
         {
-          "title": "Universal Program Wrapper: reference executor",
+          "title": "Universal Program Wrapper 0.1.1 (standalone reference)",
           "path": "universal-program-wrapper/README.md",
           "kind": "guide",
           "url": "https://github.com/alia-june/xOSG-prototype/blob/main/universal-program-wrapper/README.md"
@@ -205,10 +205,16 @@
           "path": "universal-program-wrapper/PUBLICATION_NOTES.md",
           "kind": "guide",
           "url": "https://github.com/alia-june/xOSG-prototype/blob/main/universal-program-wrapper/PUBLICATION_NOTES.md"
+        },
+        {
+          "title": "UPW 0.1.1 repair validation and limits",
+          "path": "universal-program-wrapper/REPAIR_VALIDATION.md",
+          "kind": "evidence",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/main/universal-program-wrapper/REPAIR_VALIDATION.md"
         }
       ],
-      "source_commit": "4f9da2daed1546317cb7fea4fba6048ac5701ddc",
-      "source_checked_on": "2026-11-28"
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_checked_on": "2026-11-29"
     },
     {
       "repository": "alia-june/Lunar-Flower",
@@ -266,8 +272,8 @@
           "url": "https://github.com/alia-june/Lunar-Flower/blob/main/ai.landing.pad.low-mem.json"
         }
       ],
-      "source_commit": "80a4eef6afbcab211a9d00cfc34c05f02a9f4ebf",
-      "source_checked_on": "2026-11-28"
+      "source_commit": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+      "source_checked_on": "2026-11-29"
     },
     {
       "repository": "alia-june/this-repository-machine-interface",
@@ -323,10 +329,16 @@
           "path": "ai.egress.json",
           "kind": "machine",
           "url": "https://github.com/alia-june/this-repository-machine-interface/blob/main/ai.egress.json"
+        },
+        {
+          "title": "Opt-in theory reference bundle (non-executing)",
+          "path": "reference/ethical-and-intellectual-theory/README.md",
+          "kind": "reference",
+          "url": "https://github.com/alia-june/this-repository-machine-interface/blob/main/reference/ethical-and-intellectual-theory/README.md"
         }
       ],
       "source_commit": "c0a234fb76787670f621360549dba66c606bcbe1",
-      "source_checked_on": "2026-11-28"
+      "source_checked_on": "2026-11-29"
     },
     {
       "repository": "alia-june/alia-june.github.io",
@@ -366,8 +378,8 @@
           "url": "https://github.com/alia-june/alia-june.github.io/blob/main/INDEX_AUDIT_2026-11-23.md"
         }
       ],
-      "source_commit": "589e5448eb7d84623dfec985a0eb9eff01a0062c",
-      "source_checked_on": "2026-11-28"
+      "source_commit": "b10de330b2c06c90e14840e38908f79ea21c7a09",
+      "source_checked_on": "2026-11-29"
     },
     {
       "repository": "alia-june/xOSG-Orchestration",
@@ -409,10 +421,52 @@
       ],
       "public": true,
       "source_commit": "2dfe9326644ebaa6776214173b1a11cd13c9bd3f",
-      "source_checked_on": "2026-11-28"
+      "source_checked_on": "2026-11-29"
+    },
+    {
+      "repository": "alia-june/ready-made-tools",
+      "repository_url": "https://github.com/alia-june/ready-made-tools",
+      "title": "Ready-Made Tools",
+      "public": true,
+      "subject": "Local Python tools for image derivatives, inspectable code construction and structural text analysis",
+      "evidence_boundary": "Code-Lexigraph does not run generated Python. The NLP basic tool and Lattice image adapter prepare data without granting execution authority.",
+      "entries": [
+        {
+          "title": "Tool directory and licenses",
+          "path": "README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/README.md"
+        },
+        {
+          "title": "Image conversion and metadata tools",
+          "path": "image-data-transformation-tools/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/image-data-transformation-tools/README.md"
+        },
+        {
+          "title": "Lattice image-data adapter",
+          "path": "lattice-image-data-adapter/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/lattice-image-data-adapter/README.md"
+        },
+        {
+          "title": "Code-Lexigraph 0.1.0 source kit",
+          "path": "code-lexigraph/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/code-lexigraph/README.md"
+        },
+        {
+          "title": "NLP Offline Interpreter 0.1.1rc1 source kit",
+          "path": "nlp-offline-interpreter/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/nlp-offline-interpreter/README.md"
+        }
+      ],
+      "source_commit": "54051936f40c07a6c4672136959d82f0def5be4e",
+      "source_checked_on": "2026-11-29"
     }
   ],
-  "previous_snapshot": "snapshots/research-index-2026-11-23.json",
+  "previous_snapshot": "snapshots/research-index-2026-11-28.json",
   "gate_version_route": {
     "status": "PROPOSED_NOT_ADOPTED",
     "ordered_gates": 7,
