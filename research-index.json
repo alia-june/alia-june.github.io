@@ -111,6 +111,24 @@
           "url": "https://github.com/alia-june/xOSG-prototype/blob/main/README.md"
         },
         {
+          "title": "Naked Shell design",
+          "path": "Naked Shell/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/main/Naked%20Shell/README.md"
+        },
+        {
+          "title": "Naked Shell interfaces",
+          "path": "Naked Shell/interfaces/readme.md",
+          "kind": "index",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/main/Naked%20Shell/interfaces/readme.md"
+        },
+        {
+          "title": "Scaffold Walker v0.8",
+          "path": "Naked Shell/interfaces/scaffold-walker/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/main/Naked%20Shell/interfaces/scaffold-walker/README.md"
+        },
+        {
           "title": "Instrumentation family",
           "path": "docs/xosg/README.md",
           "kind": "index",
@@ -213,8 +231,8 @@
           "url": "https://github.com/alia-june/xOSG-prototype/blob/main/universal-program-wrapper/REPAIR_VALIDATION.md"
         }
       ],
-      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/Lunar-Flower",
