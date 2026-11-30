@@ -1,6 +1,6 @@
 {
   "schema": "alia-june.public-research-index.v1",
-  "snapshot_date": "2026-11-29",
+  "snapshot_date": "2026-11-30",
   "owner": "alia-june",
   "scope": "Public repository entry points only; private repositories, credentials, personal preservation data and unpublished work are excluded.",
   "coverage": "Curated index of the public repositories and their principal published entry points. Not an exhaustive enumeration of every file, branch, release or commit.",
@@ -94,8 +94,8 @@
           "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/blue-prints/gates/README.md"
         }
       ],
-      "source_commit": "646aa928c8ea77dd19efa8647019ad35122f91f7",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "8c567690baaf223b39495d198f3d3f627366113d",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/xOSG-prototype",
@@ -291,7 +291,7 @@
         }
       ],
       "source_commit": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/this-repository-machine-interface",
@@ -356,7 +356,7 @@
         }
       ],
       "source_commit": "c0a234fb76787670f621360549dba66c606bcbe1",
-      "source_checked_on": "2026-11-29"
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/alia-june.github.io",
@@ -396,8 +396,8 @@
           "url": "https://github.com/alia-june/alia-june.github.io/blob/main/INDEX_AUDIT_2026-11-23.md"
         }
       ],
-      "source_commit": "b10de330b2c06c90e14840e38908f79ea21c7a09",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "d24ebc32ad6f4705e6dc128164c5d600f5a831fb",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/xOSG-Orchestration",
@@ -438,8 +438,8 @@
         }
       ],
       "public": true,
-      "source_commit": "2dfe9326644ebaa6776214173b1a11cd13c9bd3f",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "669e5801e9b42f4341efeb5ea8767ebf7c1984a4",
+      "source_checked_on": "2026-11-30"
     },
     {
       "repository": "alia-june/ready-made-tools",
@@ -480,8 +480,8 @@
           "url": "https://github.com/alia-june/ready-made-tools/blob/main/nlp-offline-interpreter/README.md"
         }
       ],
-      "source_commit": "54051936f40c07a6c4672136959d82f0def5be4e",
-      "source_checked_on": "2026-11-29"
+      "source_commit": "99dc6c4b57857cad3be9a08488ea5ab32c1caee1",
+      "source_checked_on": "2026-11-30"
     }
   ],
   "previous_snapshot": "snapshots/research-index-2026-11-28.json",
