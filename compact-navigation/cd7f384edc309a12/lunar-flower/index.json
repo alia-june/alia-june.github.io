@@ -1,0 +1,43 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "alia-june/Lunar-Flower",
+  "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://alia-june.github.io/repositories/lunar-flower/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://alia-june.github.io/compact-navigation/cd7f384edc309a12/lunar-flower/page-01.json",
+      "bytes": 7937,
+      "sha256": "efb06347f0fa36e4677dc4b5b686a6870f398efe59418113ac6a2bb499fb9396",
+      "area_paths": [
+        ".",
+        "Twin-Lanterns",
+        "Twin-Lanterns/Cracked-Crystal",
+        "Twin-Lanterns/API",
+        "Twin-Lanterns/Bounce-Lab",
+        "Twin-Lanterns/Direction-Lab",
+        "Twin-Lanterns/Fidelity-Overdrive",
+        "Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha",
+        "Twin-Lanterns/No-Voxel",
+        "Twin-Lanterns/Provider-Performance"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://alia-june.github.io/compact-navigation/cd7f384edc309a12/lunar-flower/page-02.json",
+      "bytes": 4422,
+      "sha256": "b8d4055b56e4eaa7e34e12bb9a1ea8baa9bc72f464bffc72964a0bf68ff3b1d8",
+      "area_paths": [
+        "Twin-Lanterns/Spoke-Lab-2",
+        "Twin-Lanterns/Stable-1.4",
+        "development",
+        "development/mill",
+        "development/fog-guard-v2",
+        "downloads",
+        "theory"
+      ]
+    }
+  ]
+}

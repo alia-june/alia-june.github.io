@@ -1,0 +1,149 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/xOSG-prototype",
+  "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "nlp-development-suite/projects/file-atlas",
+      "entries": [
+        {
+          "title": "file-atlas overview",
+          "path": "nlp-development-suite/projects/file-atlas/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas/README.md",
+          "source_bytes": 1260
+        }
+      ],
+      "name": "file-atlas",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas"
+    },
+    {
+      "path": "nlp-development-suite/projects/lexicon-atlas",
+      "entries": [
+        {
+          "title": "lexicon-atlas overview",
+          "path": "nlp-development-suite/projects/lexicon-atlas/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas/README.md",
+          "source_bytes": 6619
+        }
+      ],
+      "name": "lexicon-atlas",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas"
+    },
+    {
+      "path": "nlp-development-suite/projects/lexicon-core",
+      "entries": [
+        {
+          "title": "lexicon-core overview",
+          "path": "nlp-development-suite/projects/lexicon-core/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core/README.md",
+          "source_bytes": 4390
+        }
+      ],
+      "name": "lexicon-core",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core"
+    },
+    {
+      "path": "nlp-development-suite/projects/natural-language-front-end",
+      "entries": [
+        {
+          "title": "natural-language-front-end overview",
+          "path": "nlp-development-suite/projects/natural-language-front-end/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end/README.md",
+          "source_bytes": 9079
+        }
+      ],
+      "name": "natural-language-front-end",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end"
+    },
+    {
+      "path": "xosg-0-math-sc0",
+      "entries": [
+        {
+          "title": "MATH.SC-0",
+          "path": "xosg-0-math-sc0/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0/README.md",
+          "source_bytes": 7992
+        }
+      ],
+      "name": "xosg-0-math-sc0",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0"
+    },
+    {
+      "path": "syn-etabit-transformer-textual",
+      "entries": [
+        {
+          "title": "Syn-Etabit Textual Transformer",
+          "path": "syn-etabit-transformer-textual/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual/README.md",
+          "source_bytes": 18628
+        }
+      ],
+      "name": "syn-etabit-transformer-textual",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual"
+    },
+    {
+      "path": "sf-amorph-data-drive",
+      "entries": [
+        {
+          "title": "sf-AmorphDataDrive",
+          "path": "sf-amorph-data-drive/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive/README.md",
+          "source_bytes": 2942
+        }
+      ],
+      "name": "sf-amorph-data-drive",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive"
+    },
+    {
+      "path": "etabit-schema",
+      "entries": [
+        {
+          "title": "Etabit Schema",
+          "path": "etabit-schema/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema/README.md",
+          "source_bytes": 27704
+        }
+      ],
+      "name": "etabit-schema",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema"
+    },
+    {
+      "path": "gfx-form-engine",
+      "entries": [
+        {
+          "title": "GFX Form Engine",
+          "path": "gfx-form-engine/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "source_bytes": 6053
+        }
+      ],
+      "name": "gfx-form-engine",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine"
+    },
+    {
+      "path": "semantic-symbol-interpreter",
+      "entries": [
+        {
+          "title": "Semantic Symbol Interpreter",
+          "path": "semantic-symbol-interpreter/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "source_bytes": 6708
+        }
+      ],
+      "name": "semantic-symbol-interpreter",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter"
+    }
+  ]
+}

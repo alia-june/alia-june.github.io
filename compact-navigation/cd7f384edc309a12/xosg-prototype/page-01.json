@@ -1,0 +1,173 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/xOSG-prototype",
+  "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "",
+      "entries": [
+        {
+          "title": "Project directory",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/README.md",
+          "source_bytes": 30930
+        }
+      ]
+    },
+    {
+      "path": "Naked Shell",
+      "entries": [
+        {
+          "title": "Naked Shell design",
+          "path": "Naked Shell/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/README.md",
+          "source_bytes": 2251
+        }
+      ],
+      "name": "Naked Shell",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell"
+    },
+    {
+      "path": "Naked Shell/interfaces",
+      "entries": [
+        {
+          "title": "Naked Shell interfaces",
+          "path": "Naked Shell/interfaces/readme.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/readme.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/readme.md",
+          "source_bytes": 2583
+        }
+      ],
+      "name": "interfaces",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces"
+    },
+    {
+      "path": "Naked Shell/interfaces/scaffold-walker",
+      "entries": [
+        {
+          "title": "Scaffold Walker v0.8",
+          "path": "Naked Shell/interfaces/scaffold-walker/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker/README.md",
+          "source_bytes": 4639
+        }
+      ],
+      "name": "scaffold-walker",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker"
+    },
+    {
+      "path": "Naked Shell/interfaces/cli-text-engine",
+      "entries": [
+        {
+          "title": "cli-text-engine overview",
+          "path": "Naked Shell/interfaces/cli-text-engine/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine/README.md",
+          "source_bytes": 2405
+        }
+      ],
+      "name": "cli-text-engine",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine"
+    },
+    {
+      "path": "docs",
+      "entries": [],
+      "name": "docs",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/docs"
+    },
+    {
+      "path": "docs/xosg",
+      "entries": [
+        {
+          "title": "Instrumentation family",
+          "path": "docs/xosg/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg/README.md",
+          "source_bytes": 2946
+        }
+      ],
+      "name": "xosg",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg"
+    },
+    {
+      "path": "syn-xOSG-0",
+      "entries": [
+        {
+          "title": "xOSG-0 development spine",
+          "path": "syn-xOSG-0/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0/README.md",
+          "source_bytes": 5175
+        }
+      ],
+      "name": "syn-xOSG-0",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0"
+    },
+    {
+      "path": "Instrumentation",
+      "entries": [
+        {
+          "title": "Tool instrumentation",
+          "path": "Instrumentation/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation/README.md",
+          "source_bytes": 7109
+        }
+      ],
+      "name": "Instrumentation",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation"
+    },
+    {
+      "path": "mill-factory",
+      "entries": [
+        {
+          "title": "Mill Factory",
+          "path": "mill-factory/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory/README.md",
+          "source_bytes": 8509
+        }
+      ],
+      "name": "mill-factory",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory"
+    },
+    {
+      "path": "code-lexigraph",
+      "entries": [
+        {
+          "title": "Code-Lexigraph",
+          "path": "code-lexigraph/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph/README.md",
+          "source_bytes": 11006
+        }
+      ],
+      "name": "code-lexigraph",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph"
+    },
+    {
+      "path": "nlp-development-suite",
+      "entries": [
+        {
+          "title": "NLP Development Suite",
+          "path": "nlp-development-suite/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/README.md",
+          "source_bytes": 34220
+        }
+      ],
+      "name": "nlp-development-suite",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite"
+    },
+    {
+      "path": "nlp-development-suite/projects",
+      "entries": [],
+      "name": "projects",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects"
+    }
+  ]
+}
