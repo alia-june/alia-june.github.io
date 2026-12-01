@@ -10,7 +10,9 @@
     {
       "title": "Project directory",
       "path": "README.md",
-      "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/README.md"
+      "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/README.md",
+      "source_bytes": 30930
     }
   ],
   "areas": [
@@ -22,7 +24,9 @@
         {
           "title": "Naked Shell design",
           "path": "Naked Shell/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/README.md",
+          "source_bytes": 2251
         }
       ],
       "areas": [
@@ -34,7 +38,9 @@
             {
               "title": "Naked Shell interfaces",
               "path": "Naked Shell/interfaces/readme.md",
-              "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/readme.md"
+              "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/readme.md",
+              "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/readme.md",
+              "source_bytes": 2583
             }
           ],
           "areas": [
@@ -46,7 +52,9 @@
                 {
                   "title": "Scaffold Walker v0.8",
                   "path": "Naked Shell/interfaces/scaffold-walker/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/scaffold-walker/README.md",
+                  "source_bytes": 4639
                 }
               ],
               "areas": []
@@ -59,7 +67,9 @@
                 {
                   "title": "cli-text-engine overview",
                   "path": "Naked Shell/interfaces/cli-text-engine/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Naked%20Shell/interfaces/cli-text-engine/README.md",
+                  "source_bytes": 2405
                 }
               ],
               "areas": []
@@ -82,7 +92,9 @@
             {
               "title": "Instrumentation family",
               "path": "docs/xosg/README.md",
-              "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg/README.md"
+              "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/docs/xosg/README.md",
+              "source_bytes": 2946
             }
           ],
           "areas": []
@@ -97,7 +109,9 @@
         {
           "title": "xOSG-0 development spine",
           "path": "syn-xOSG-0/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-xOSG-0/README.md",
+          "source_bytes": 5175
         }
       ],
       "areas": []
@@ -110,7 +124,9 @@
         {
           "title": "Tool instrumentation",
           "path": "Instrumentation/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/Instrumentation/README.md",
+          "source_bytes": 7109
         }
       ],
       "areas": []
@@ -123,7 +139,9 @@
         {
           "title": "Mill Factory",
           "path": "mill-factory/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/mill-factory/README.md",
+          "source_bytes": 8509
         }
       ],
       "areas": []
@@ -136,7 +154,9 @@
         {
           "title": "Code-Lexigraph",
           "path": "code-lexigraph/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/code-lexigraph/README.md",
+          "source_bytes": 11006
         }
       ],
       "areas": []
@@ -149,7 +169,9 @@
         {
           "title": "NLP Development Suite",
           "path": "nlp-development-suite/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/README.md",
+          "source_bytes": 34220
         }
       ],
       "areas": [
@@ -167,7 +189,9 @@
                 {
                   "title": "file-atlas overview",
                   "path": "nlp-development-suite/projects/file-atlas/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/file-atlas/README.md",
+                  "source_bytes": 1260
                 }
               ],
               "areas": []
@@ -180,7 +204,9 @@
                 {
                   "title": "lexicon-atlas overview",
                   "path": "nlp-development-suite/projects/lexicon-atlas/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-atlas/README.md",
+                  "source_bytes": 6619
                 }
               ],
               "areas": []
@@ -193,7 +219,9 @@
                 {
                   "title": "lexicon-core overview",
                   "path": "nlp-development-suite/projects/lexicon-core/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/lexicon-core/README.md",
+                  "source_bytes": 4390
                 }
               ],
               "areas": []
@@ -206,7 +234,9 @@
                 {
                   "title": "natural-language-front-end overview",
                   "path": "nlp-development-suite/projects/natural-language-front-end/README.md",
-                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end/README.md"
+                  "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end/README.md",
+                  "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/nlp-development-suite/projects/natural-language-front-end/README.md",
+                  "source_bytes": 9079
                 }
               ],
               "areas": []
@@ -223,7 +253,9 @@
         {
           "title": "MATH.SC-0",
           "path": "xosg-0-math-sc0/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/xosg-0-math-sc0/README.md",
+          "source_bytes": 7992
         }
       ],
       "areas": []
@@ -236,7 +268,9 @@
         {
           "title": "Syn-Etabit Textual Transformer",
           "path": "syn-etabit-transformer-textual/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/syn-etabit-transformer-textual/README.md",
+          "source_bytes": 18628
         }
       ],
       "areas": []
@@ -249,7 +283,9 @@
         {
           "title": "sf-AmorphDataDrive",
           "path": "sf-amorph-data-drive/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/sf-amorph-data-drive/README.md",
+          "source_bytes": 2942
         }
       ],
       "areas": []
@@ -262,7 +298,9 @@
         {
           "title": "Etabit Schema",
           "path": "etabit-schema/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/etabit-schema/README.md",
+          "source_bytes": 27704
         }
       ],
       "areas": []
@@ -275,7 +313,9 @@
         {
           "title": "GFX Form Engine",
           "path": "gfx-form-engine/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "source_bytes": 6053
         }
       ],
       "areas": []
@@ -288,7 +328,9 @@
         {
           "title": "Semantic Symbol Interpreter",
           "path": "semantic-symbol-interpreter/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "source_bytes": 6708
         }
       ],
       "areas": []
@@ -301,7 +343,9 @@
         {
           "title": "Holoquary",
           "path": "holoquary/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary/README.md",
+          "source_bytes": 28855
         }
       ],
       "areas": []
@@ -314,7 +358,9 @@
         {
           "title": "Governed Microserver Transmigration",
           "path": "governed-microserver-transmigration/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration/README.md",
+          "source_bytes": 9038
         }
       ],
       "areas": []
@@ -327,17 +373,23 @@
         {
           "title": "Universal Program Wrapper 0.1.1 (standalone reference)",
           "path": "universal-program-wrapper/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/README.md",
+          "source_bytes": 3429
         },
         {
           "title": "UPW publication and implementation limits",
           "path": "universal-program-wrapper/PUBLICATION_NOTES.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/PUBLICATION_NOTES.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/PUBLICATION_NOTES.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/PUBLICATION_NOTES.md",
+          "source_bytes": 5710
         },
         {
           "title": "UPW 0.1.1 repair validation and limits",
           "path": "universal-program-wrapper/REPAIR_VALIDATION.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/REPAIR_VALIDATION.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/REPAIR_VALIDATION.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/REPAIR_VALIDATION.md",
+          "source_bytes": 3092
         }
       ],
       "areas": []
@@ -350,7 +402,9 @@
         {
           "title": "amorphous-durable-ai-workspace overview",
           "path": "amorphous-durable-ai-workspace/README.md",
-          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace/README.md"
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace/README.md",
+          "source_bytes": 19903
         }
       ],
       "areas": []

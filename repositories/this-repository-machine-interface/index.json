@@ -10,7 +10,9 @@
     {
       "title": "Project front door",
       "path": "README.md",
-      "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/README.md"
+      "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/README.md",
+      "source_bytes": 8429
     },
     {
       "title": "Heuristic landing pad",
@@ -52,12 +54,16 @@
         {
           "title": "Human machine-interface guide",
           "path": ".ai.system.logic/human.README.md",
-          "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.README.md"
+          "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.README.md",
+          "source_bytes": 5906
         },
         {
           "title": "Audited JSON record map",
           "path": ".ai.system.logic/human.PROJECT_JSON_MAP.md",
-          "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.PROJECT_JSON_MAP.md"
+          "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/.ai.system.logic/human.PROJECT_JSON_MAP.md",
+          "source_bytes": 7997
         }
       ],
       "areas": []
@@ -76,7 +82,9 @@
             {
               "title": "Opt-in theory reference bundle (non-executing)",
               "path": "reference/ethical-and-intellectual-theory/README.md",
-              "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/README.md"
+              "url": "https://github.com/alia-june/this-repository-machine-interface/blob/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/README.md",
+              "raw_text_url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/README.md",
+              "source_bytes": 1846
             },
             {
               "title": "Opt-in theory manifest",

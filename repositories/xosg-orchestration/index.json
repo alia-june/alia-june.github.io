@@ -10,7 +10,9 @@
     {
       "title": "Component directory",
       "path": "README.md",
-      "url": "https://github.com/alia-june/xOSG-Orchestration/blob/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/README.md"
+      "url": "https://github.com/alia-june/xOSG-Orchestration/blob/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-Orchestration/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/README.md",
+      "source_bytes": 7269
     },
     {
       "title": "Publication approval and review boundaries",
@@ -45,7 +47,9 @@
         {
           "title": "SemioTrace research prototype",
           "path": "semiotrace/README.md",
-          "url": "https://github.com/alia-june/xOSG-Orchestration/blob/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/semiotrace/README.md"
+          "url": "https://github.com/alia-june/xOSG-Orchestration/blob/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/semiotrace/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-Orchestration/8a9c5ea591fdc5d8936ee4d618ee54a67f67688d/semiotrace/README.md",
+          "source_bytes": 6697
         }
       ],
       "areas": []
