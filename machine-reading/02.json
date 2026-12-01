@@ -1,0 +1,24 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "AI collaboration and attribution",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/02-ai-collaboration-and-attribution.md",
+    "bytes": 16064,
+    "sha256": "20070db5771c0ed14e2432e61b451cbe183ba2c494334b9897cc4a53ad5f9060"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8159,
+      "bytes": 8160,
+      "sha256": "a118e8f5aff2c524cbc77383a1ac2c405db299f599fb395ba23306c3f52c8a5f"
+    },
+    {
+      "first_byte": 8160,
+      "last_byte": 16063,
+      "bytes": 7904,
+      "sha256": "46db1acfa18adf1215541010fe007b11ed922b690ce1a2b0cb4d311e93ca1ef0"
+    }
+  ]
+}

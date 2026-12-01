@@ -1,0 +1,30 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Public outreach",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/10-public-outreach.md",
+    "bytes": 22109,
+    "sha256": "69d1965d103fa19a9690d82f9e4079fc01cb15050b112a1fd97cac8bffad88e7"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8175,
+      "bytes": 8176,
+      "sha256": "1513fafdcb7bfcea9fa863632fd8e07375f6ea94bdf017463599ee11c8844b91"
+    },
+    {
+      "first_byte": 8176,
+      "last_byte": 15735,
+      "bytes": 7560,
+      "sha256": "3018c1a2a459ee0cadbcd6aac8b7c7a13b545cee681d98966d249fc31252051a"
+    },
+    {
+      "first_byte": 15736,
+      "last_byte": 22108,
+      "bytes": 6373,
+      "sha256": "a9a5f33cd7a6c72813b98d4a9eaeb26eb63adfbfd253ba8ac7f2ff7a870e0fc7"
+    }
+  ]
+}

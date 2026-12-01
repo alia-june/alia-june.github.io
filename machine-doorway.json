@@ -1,0 +1,25 @@
+{
+  "schema": "repository-machine-doorway/1",
+  "owner": "alia-june",
+  "source_repository": "alia-june/this-repository-machine-interface",
+  "source_revision": "c0a234fb76787670f621360549dba66c606bcbe1",
+  "public_repository_catalog": "https://alia-june.github.io/research-index.json",
+  "mode": "REFERENCE_ONLY",
+  "automatic_ingestion": false,
+  "authority": "NONE_CONFERRED",
+  "orientation": {
+    "compact_for_ai": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/ai.landing.pad.low-mem.json",
+    "expanded_for_heuristic_engines": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/ai.landing.pad.json"
+  },
+  "local_exchange": {
+    "ingress": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/ai.ingress.json",
+    "launch": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/ai.launch.pad.json",
+    "egress": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/ai.egress.json"
+  },
+  "optional_theory": {
+    "mode": "OPT_IN_REFERENCE_ONLY",
+    "original_manifest": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/manifest.json",
+    "bounded_reading_index": "https://alia-june.github.io/machine-reading/index.json",
+    "max_range_bytes": 8192
+  }
+}

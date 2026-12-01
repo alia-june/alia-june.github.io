@@ -1,0 +1,120 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Architectural blueprints",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/05-architectural-blueprints.md",
+    "bytes": 138348,
+    "sha256": "c41aaa5f146052303be23400224547a057b028b863ff03b0fa1c70f963cc5856"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 7882,
+      "bytes": 7883,
+      "sha256": "e2a2f33f74af3b24f4d8f4316eb5c4651dcabd8dcb2dc943bd5de04de9d8e960"
+    },
+    {
+      "first_byte": 7883,
+      "last_byte": 15989,
+      "bytes": 8107,
+      "sha256": "b357a74128beec199271f20a5cfc52907927a71ecdec90e3c667e972e85c70b7"
+    },
+    {
+      "first_byte": 15990,
+      "last_byte": 24045,
+      "bytes": 8056,
+      "sha256": "e0dfcd4f61f45d2b416f7608096cdcae23946e5ae2d74f2fa66268b3266d7fb4"
+    },
+    {
+      "first_byte": 24046,
+      "last_byte": 31607,
+      "bytes": 7562,
+      "sha256": "ff26621928dffb715d8e77019f126f296ae7205b8731bdb1dd08403287e99144"
+    },
+    {
+      "first_byte": 31608,
+      "last_byte": 39619,
+      "bytes": 8012,
+      "sha256": "62ac514aa8717d5d85b4d919dd170a6dcb3009b385e30e1fba69c4fd327f8a53"
+    },
+    {
+      "first_byte": 39620,
+      "last_byte": 47656,
+      "bytes": 8037,
+      "sha256": "5a22d30e800962ce8382d53f2bbe2ca87348103499415a60fc37251cd38212c4"
+    },
+    {
+      "first_byte": 47657,
+      "last_byte": 55806,
+      "bytes": 8150,
+      "sha256": "1f3185f39504c648803847efbe6abe93be731519dc11a47fa67c5999104ec989"
+    },
+    {
+      "first_byte": 55807,
+      "last_byte": 63947,
+      "bytes": 8141,
+      "sha256": "a64014c5529dbc865378ae9a6aee46edfb3477c7df86366d55d08402298867d2"
+    },
+    {
+      "first_byte": 63948,
+      "last_byte": 71973,
+      "bytes": 8026,
+      "sha256": "7b06e9c9c3e97cdaf24f4ea56099a67d2ea2a2cf69e9bdf9a36c3c95b635c588"
+    },
+    {
+      "first_byte": 71974,
+      "last_byte": 80164,
+      "bytes": 8191,
+      "sha256": "092ba6996853fcaf2fe6fbafb3c37501cc07c593fffd00ddc7628a5c3a332a05"
+    },
+    {
+      "first_byte": 80165,
+      "last_byte": 87936,
+      "bytes": 7772,
+      "sha256": "b24a163f7774bce722203b8b14b809f1a31ce232a407ca6787f88b788ca2310e"
+    },
+    {
+      "first_byte": 87937,
+      "last_byte": 95990,
+      "bytes": 8054,
+      "sha256": "dd96bbe734d5c025965d89a9c74b2f1b40fa9c3ece6ee93f874b219b9a934660"
+    },
+    {
+      "first_byte": 95991,
+      "last_byte": 103856,
+      "bytes": 7866,
+      "sha256": "56304241ab38dc68031da67085a14df2e7d13cab64279057be25789631f39aea"
+    },
+    {
+      "first_byte": 103857,
+      "last_byte": 110928,
+      "bytes": 7072,
+      "sha256": "facfa6cc229bcafa0da1e19c52b0ba3c1e36af85068807968386b6970a5c27f3"
+    },
+    {
+      "first_byte": 110929,
+      "last_byte": 119117,
+      "bytes": 8189,
+      "sha256": "7643cca3dc29e062ac950f3fc4866b63e52da56890a475dee6661c9efde932d7"
+    },
+    {
+      "first_byte": 119118,
+      "last_byte": 127284,
+      "bytes": 8167,
+      "sha256": "d9b009419bef37c3047ea9fe7068570ca3f3485f39a5459b5cf85d18ac933d9f"
+    },
+    {
+      "first_byte": 127285,
+      "last_byte": 133062,
+      "bytes": 5778,
+      "sha256": "27a2ba3795df47b5b29e82bda9f1f2114c50a247f2157941bc3eb86fa0845b31"
+    },
+    {
+      "first_byte": 133063,
+      "last_byte": 138347,
+      "bytes": 5285,
+      "sha256": "1b4e13f114c975a2d6589e4aae2e1bb653516e4530b6ee5d5339854dee9d875f"
+    }
+  ]
+}

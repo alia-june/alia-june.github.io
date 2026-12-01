@@ -1,0 +1,102 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Legal theory",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/04-legal-theory.md",
+    "bytes": 114691,
+    "sha256": "63b925f81aaea85d7a2e91ed0e5939979151fe779cb3727dc8725916fe6ec88e"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 7566,
+      "bytes": 7567,
+      "sha256": "c2bde1700802b6faafd678fbb8958532de938be2b6c135ad41440b762001c533"
+    },
+    {
+      "first_byte": 7567,
+      "last_byte": 15526,
+      "bytes": 7960,
+      "sha256": "48142cc6a1a2469dc9bc49feec9c9b855f6fb52350e89edbaa58b2bcb0aa6d1b"
+    },
+    {
+      "first_byte": 15527,
+      "last_byte": 23217,
+      "bytes": 7691,
+      "sha256": "191dfffbec0e207229a87289af4205251c4497d744d26e9a0544a90e41b79d95"
+    },
+    {
+      "first_byte": 23218,
+      "last_byte": 31329,
+      "bytes": 8112,
+      "sha256": "428735249d74dd6debe4be0f9ab2114ac4b11410086c6a5c4ae6f39af8fd9cd2"
+    },
+    {
+      "first_byte": 31330,
+      "last_byte": 39448,
+      "bytes": 8119,
+      "sha256": "f9bb17c44a09877f6dc3b8a1ee6a8628b02237c6b835477609e0cea2186b1814"
+    },
+    {
+      "first_byte": 39449,
+      "last_byte": 47590,
+      "bytes": 8142,
+      "sha256": "1d6f7a7858fa61b275397313e359d0bb6da348ccb67d0ee801d18f5c3dd6d0b9"
+    },
+    {
+      "first_byte": 47591,
+      "last_byte": 55672,
+      "bytes": 8082,
+      "sha256": "7bfffda3cef80cd3a4ce5cf190f1cab8fb7701124491578f52b1c07ed4db1fc6"
+    },
+    {
+      "first_byte": 55673,
+      "last_byte": 63491,
+      "bytes": 7819,
+      "sha256": "4dbaef84a1dd0cab5cdd5ec8e364a2245eab280267174e6e3e818963362fbd18"
+    },
+    {
+      "first_byte": 63492,
+      "last_byte": 71192,
+      "bytes": 7701,
+      "sha256": "fb9443c7b667a239ffc7015b667ef09ceda190f7cee4e4dc59e7d7d4e4ae5232"
+    },
+    {
+      "first_byte": 71193,
+      "last_byte": 79377,
+      "bytes": 8185,
+      "sha256": "2f1e74ce05c9f953bfe683f0e21dcd87f98def0d396fb5ad62e8d5c1be8c48a4"
+    },
+    {
+      "first_byte": 79378,
+      "last_byte": 87216,
+      "bytes": 7839,
+      "sha256": "70f5efd5b4e80c48937a7e2708b6f960bc9cd0d6ff9d88284462d08f0a82ec16"
+    },
+    {
+      "first_byte": 87217,
+      "last_byte": 95114,
+      "bytes": 7898,
+      "sha256": "b866361fbfb5204426859c38b66ae008285ed2fe44fe053d8f78f431194d0b23"
+    },
+    {
+      "first_byte": 95115,
+      "last_byte": 103072,
+      "bytes": 7958,
+      "sha256": "60a76600a0e46f6578dd58c3f302d2380dadb2cb8b7c68fbd6091ec2e8214a44"
+    },
+    {
+      "first_byte": 103073,
+      "last_byte": 111225,
+      "bytes": 8153,
+      "sha256": "82c97a2c7c39ce77b4bc0ded4f2612243cc9b5e6980429cd9274392552205e25"
+    },
+    {
+      "first_byte": 111226,
+      "last_byte": 114690,
+      "bytes": 3465,
+      "sha256": "a1578092c751ce19690723d326213bdfeb835b754da89215a1576bc03e78a0e6"
+    }
+  ]
+}

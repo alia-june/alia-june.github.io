@@ -1,0 +1,108 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Gate Zero: C2 and C3 closure records",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/07-gate-zero-closure-records.md",
+    "bytes": 112211,
+    "sha256": "d2b6fe1aec8a268c83611447b82c94b5d951123708a067a3bbabfb3480f95e9e"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 7059,
+      "bytes": 7060,
+      "sha256": "c3d5abe6c0fb643817a69be6758e537ff95bcb14ad3a19e4f3d49a04b0d038ca"
+    },
+    {
+      "first_byte": 7060,
+      "last_byte": 15223,
+      "bytes": 8164,
+      "sha256": "2b62afa98ff8ce84792edf4fb25834b020242e46aab9503b66064e4b7e449f22"
+    },
+    {
+      "first_byte": 15224,
+      "last_byte": 23262,
+      "bytes": 8039,
+      "sha256": "1c9bcd120c1dd8b00e78a1f8862e2a52586b86161c8f59c5715b577c365a77bc"
+    },
+    {
+      "first_byte": 23263,
+      "last_byte": 30915,
+      "bytes": 7653,
+      "sha256": "2338029b40f9db3c65b8ec429a874404ef5920e0243415e8cb5a80daedfae0e6"
+    },
+    {
+      "first_byte": 30916,
+      "last_byte": 39015,
+      "bytes": 8100,
+      "sha256": "9182da31aa5b74360ddc2db748c598e062dbac1bf3f4ee487133b00b1c68eaf2"
+    },
+    {
+      "first_byte": 39016,
+      "last_byte": 47191,
+      "bytes": 8176,
+      "sha256": "b2f4a3f257d9ddf54f5c7352435f9f38a5d4230f5eb47a501d6045c2b378514b"
+    },
+    {
+      "first_byte": 47192,
+      "last_byte": 54551,
+      "bytes": 7360,
+      "sha256": "ddd52454a52187a95ad3515f432db3cc9736bffefda1a6ac7df5f5e4ef6e2196"
+    },
+    {
+      "first_byte": 54552,
+      "last_byte": 62739,
+      "bytes": 8188,
+      "sha256": "ec029ec48eca0fd76a28f6c294c5d0e42583fad746b13ee5150b94b8abf1864b"
+    },
+    {
+      "first_byte": 62740,
+      "last_byte": 68437,
+      "bytes": 5698,
+      "sha256": "3bba2279000020e8b2be93248a4dc56193188c2d1bbfdeadf3107eb853a54d9a"
+    },
+    {
+      "first_byte": 68438,
+      "last_byte": 73236,
+      "bytes": 4799,
+      "sha256": "22500366ebc3b14edaedec88713e96a4ac528d1c4e199d63584b48ba8b562194"
+    },
+    {
+      "first_byte": 73237,
+      "last_byte": 81359,
+      "bytes": 8123,
+      "sha256": "86cba46dd2198f05c7036148da1da99043ecfc83adef3479f033a57e51c79416"
+    },
+    {
+      "first_byte": 81360,
+      "last_byte": 88442,
+      "bytes": 7083,
+      "sha256": "ccb98ebdf7df5ff67333ec0484a77d4b3f9f61007325b45bfcb414dce3de3e05"
+    },
+    {
+      "first_byte": 88443,
+      "last_byte": 93255,
+      "bytes": 4813,
+      "sha256": "a192a2c43ce453cb09560591e5363b000372cfda6dc6850df6632445ec259b19"
+    },
+    {
+      "first_byte": 93256,
+      "last_byte": 99957,
+      "bytes": 6702,
+      "sha256": "ac590c9e1f3eeaa925ee2c3dac2c921c6c0be7c96b19d4ca66f11029736ff715"
+    },
+    {
+      "first_byte": 99958,
+      "last_byte": 107627,
+      "bytes": 7670,
+      "sha256": "7435386fd309e09e1b905d3c5cc93f38329d2e8b24d3f134591cf2b550436942"
+    },
+    {
+      "first_byte": 107628,
+      "last_byte": 112210,
+      "bytes": 4583,
+      "sha256": "68498feca05a08086228c84c4b4e008200a4019f908697964da3d32a2471de14"
+    }
+  ]
+}

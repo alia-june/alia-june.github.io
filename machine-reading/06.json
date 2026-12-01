@@ -1,0 +1,72 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Gate Zero: foundations and modular axioms",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/06-gate-zero-foundations.md",
+    "bytes": 71311,
+    "sha256": "f319f9c17a924f58319ff1cd03f42775f07d3336748b57f62e1db4cbc351e5db"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8097,
+      "bytes": 8098,
+      "sha256": "7d817df47755aa71b34ed4a180013ce51444aad4cb57fdbd1a50a0634b6f216b"
+    },
+    {
+      "first_byte": 8098,
+      "last_byte": 15770,
+      "bytes": 7673,
+      "sha256": "8495669b5ca24bbf605c772397fd1973d38a58dc5dde6f1ad1e1dfe81805434a"
+    },
+    {
+      "first_byte": 15771,
+      "last_byte": 23950,
+      "bytes": 8180,
+      "sha256": "c7a86c4fcb115e714bd280832e1994e4e9f9e2d4d89bb72a89a99e7957576228"
+    },
+    {
+      "first_byte": 23951,
+      "last_byte": 32061,
+      "bytes": 8111,
+      "sha256": "02543eebe7a91692f4cd0d88c92701ee0a90229f03dfa65780ebf0fed726fa5e"
+    },
+    {
+      "first_byte": 32062,
+      "last_byte": 40173,
+      "bytes": 8112,
+      "sha256": "16d59a880a62ce7f7777d701d83e00cfd8ea2d7281a6064eda12efca8eee6574"
+    },
+    {
+      "first_byte": 40174,
+      "last_byte": 47699,
+      "bytes": 7526,
+      "sha256": "f7fd1a7f1d5777fd71b668bc851767c54d0734d63690132059645329b1eddbca"
+    },
+    {
+      "first_byte": 47700,
+      "last_byte": 55622,
+      "bytes": 7923,
+      "sha256": "cca9a0ea64fa951a35892542284656f68c90ec37db8036ea3dbdedecb44ddd84"
+    },
+    {
+      "first_byte": 55623,
+      "last_byte": 62475,
+      "bytes": 6853,
+      "sha256": "61e2e82259653016da06e94ada1bc6195759a19389f8e6a9b33eebbab3eb262e"
+    },
+    {
+      "first_byte": 62476,
+      "last_byte": 69365,
+      "bytes": 6890,
+      "sha256": "9d09db95a64998d34d0704ef4361e3cc919b1dd2cb7f01b751858ce9c19c9516"
+    },
+    {
+      "first_byte": 69366,
+      "last_byte": 71310,
+      "bytes": 1945,
+      "sha256": "6e000bdf782ef0261efafd4f5919c9dc02e0d80378b9bd0c7620da8cbe3bbdd1"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Expert-system operations and ordered gates",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/08-expert-system-operations-and-gates.md",
+    "bytes": 201385,
+    "sha256": "3dc26b0914508a6e5f37efcef4b9b3e132a802e247f842914cf2c948c70719c1"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8138,
+      "bytes": 8139,
+      "sha256": "8f495602e5a46edc679ff1643448de1795de4a751f3d420d7a1a346a3762ba5f"
+    },
+    {
+      "first_byte": 8139,
+      "last_byte": 16003,
+      "bytes": 7865,
+      "sha256": "a3be231a94878f7f8e2d88c6882afd8feecff126e740045c02d7c72b7c5119a4"
+    },
+    {
+      "first_byte": 16004,
+      "last_byte": 21846,
+      "bytes": 5843,
+      "sha256": "fd1c36ccfe7681e6e9149040cba1561807068644b1bcc51202c22efdfca1e8c4"
+    },
+    {
+      "first_byte": 21847,
+      "last_byte": 29952,
+      "bytes": 8106,
+      "sha256": "7dc07692b451f0fa9015f0d65d89a9906a8e92798ec453d8a905fb46a457ed20"
+    },
+    {
+      "first_byte": 29953,
+      "last_byte": 37839,
+      "bytes": 7887,
+      "sha256": "2e641c0c385b3aaae960a9991e29d8df7e942f75c184e27e6cd3f78203325087"
+    },
+    {
+      "first_byte": 37840,
+      "last_byte": 44123,
+      "bytes": 6284,
+      "sha256": "ead5f00c7172a6f8bf38914b311e5024e2e887bb9602039d1c133a06d7fc6f0f"
+    },
+    {
+      "first_byte": 44124,
+      "last_byte": 50504,
+      "bytes": 6381,
+      "sha256": "87b9f7a7eed17c4b40551db5750febdc448a35c4c6e71123f65001e880298cbc"
+    },
+    {
+      "first_byte": 50505,
+      "last_byte": 56478,
+      "bytes": 5974,
+      "sha256": "fc3d88430b69978fc8bad5f7cbd7f264b557b6d74b10a142a0d7725469c381ca"
+    },
+    {
+      "first_byte": 56479,
+      "last_byte": 64460,
+      "bytes": 7982,
+      "sha256": "fc54bad295a84124f9204c41492a18170390c8b7efff067f78a99a8dc11c961e"
+    },
+    {
+      "first_byte": 64461,
+      "last_byte": 72324,
+      "bytes": 7864,
+      "sha256": "a896c80cc0c6c2ceb29a601dede9d6d0cddd75f39c3a11de31432c5aecf2f72c"
+    },
+    {
+      "first_byte": 72325,
+      "last_byte": 80483,
+      "bytes": 8159,
+      "sha256": "7d217023ae05509893953a91e00c79add6d2228d918752034474a2667f6911db"
+    },
+    {
+      "first_byte": 80484,
+      "last_byte": 88440,
+      "bytes": 7957,
+      "sha256": "0331df5cdea8c8b4715d838198ec6677a328816bc59f6c98da19e4b192223be3"
+    },
+    {
+      "first_byte": 88441,
+      "last_byte": 95761,
+      "bytes": 7321,
+      "sha256": "3a9f9b29c359c160904e36b3fe16168b76ad6d5eb066111ff0a4c682cae3b186"
+    },
+    {
+      "first_byte": 95762,
+      "last_byte": 103738,
+      "bytes": 7977,
+      "sha256": "460d13b21364f9e6e2b2b1dd80592ab599695a11046e3abd98f54b86056f1ab2"
+    },
+    {
+      "first_byte": 103739,
+      "last_byte": 111805,
+      "bytes": 8067,
+      "sha256": "36115109f84b84e6baee528f79003e27673a878fdcf501d46dfdd30dc369ac12"
+    },
+    {
+      "first_byte": 111806,
+      "last_byte": 119826,
+      "bytes": 8021,
+      "sha256": "cc75b5dcd02d418d1fc32eaea01d77b458a8b6875bc40c8e9b6685208be3db32"
+    },
+    {
+      "first_byte": 119827,
+      "last_byte": 126887,
+      "bytes": 7061,
+      "sha256": "8612e6787151c4ea4ab4a2693a1ed89add0eb918c508d686318bef18c2c3069f"
+    },
+    {
+      "first_byte": 126888,
+      "last_byte": 133106,
+      "bytes": 6219,
+      "sha256": "1d88dda31a76f5ef484fa23c721073a8e543c2256af00d7be16ae302511f90f5"
+    },
+    {
+      "first_byte": 133107,
+      "last_byte": 140447,
+      "bytes": 7341,
+      "sha256": "ee29e61d1e301937773531e692d388ac86a3ab1b0485cc145cbd3e0ab4105626"
+    },
+    {
+      "first_byte": 140448,
+      "last_byte": 147911,
+      "bytes": 7464,
+      "sha256": "9f8ac1b0da2c6e4c8e64fb5bc0a836c2becc0a8eab6c58b584b809eb428b36d9"
+    },
+    {
+      "first_byte": 147912,
+      "last_byte": 156036,
+      "bytes": 8125,
+      "sha256": "f6549aa2951822f449f1b26cac9f664ff76dba04855f996ab169713594b091bc"
+    },
+    {
+      "first_byte": 156037,
+      "last_byte": 164113,
+      "bytes": 8077,
+      "sha256": "fb80b49dcf2c96d885c7fc52e140b18b0b1daf048ba0024ca85edd95f37db80a"
+    },
+    {
+      "first_byte": 164114,
+      "last_byte": 171955,
+      "bytes": 7842,
+      "sha256": "908608577e6ed771fbae8c581a28a56118e3c2a1fca79a1e8c7b9e7596b02219"
+    },
+    {
+      "first_byte": 171956,
+      "last_byte": 179444,
+      "bytes": 7489,
+      "sha256": "5aaa50a4bb54a2297bd075218ea54d441ba36547afe828477d91e6425b72bf48"
+    },
+    {
+      "first_byte": 179445,
+      "last_byte": 186849,
+      "bytes": 7405,
+      "sha256": "dc36e24dde861d1cbbe2ed1554b3af93710959d5dc3a3f5e03c04b57e508731f"
+    },
+    {
+      "first_byte": 186850,
+      "last_byte": 192644,
+      "bytes": 5795,
+      "sha256": "95e56520818bf8badfc8d311fcccb657ebe57a00008584b2ef57948ac55b3101"
+    },
+    {
+      "first_byte": 192645,
+      "last_byte": 200487,
+      "bytes": 7843,
+      "sha256": "58314d3421dbb9bb467ab8d4be219b9425738806a92496a9efb7a910efec1629"
+    },
+    {
+      "first_byte": 200488,
+      "last_byte": 201384,
+      "bytes": 897,
+      "sha256": "43d80417dbac0393c6a415c50eae333ba686e1fbb640dea5adc249a16302ab7d"
+    }
+  ]
+}

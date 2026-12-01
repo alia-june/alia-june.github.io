@@ -1,0 +1,112 @@
+{
+  "schema": "repository-reference-reading-tier/1",
+  "owner": "alia-june",
+  "source_revision": "c0a234fb76787670f621360549dba66c606bcbe1",
+  "original_manifest": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/manifest.json",
+  "access_mode": "OPT_IN_REFERENCE_ONLY",
+  "automatic_ingestion": false,
+  "runtime_effect": "NONE_CONFERRED",
+  "max_range_bytes": 8192,
+  "range_rule": "Request one byte range. Accept only HTTP 206 with the exact Content-Range, length and SHA-256. If a server ignores ranges, abort without consuming the full body. Parts are sequential UTF-8 slices, not standalone documents. Reassemble in order and verify the source SHA-256.",
+  "chapters": [
+    {
+      "order": 1,
+      "title": "Research ethics and provenance",
+      "range_map": "/machine-reading/01.json",
+      "bytes": 3027,
+      "sha256": "d9d6f418ea97a1b351add16990486ea90e3e83fe0c15d1194600951ec481f299",
+      "source_bytes": 118720,
+      "range_count": 15
+    },
+    {
+      "order": 2,
+      "title": "AI collaboration and attribution",
+      "range_map": "/machine-reading/02.json",
+      "bytes": 815,
+      "sha256": "89441c5c88846e3207f9246358d2c8685039bd35bbd8dd49eec59ad33946b1ab",
+      "source_bytes": 16064,
+      "range_count": 2
+    },
+    {
+      "order": 3,
+      "title": "Programming doctrine",
+      "range_map": "/machine-reading/03.json",
+      "bytes": 5071,
+      "sha256": "15b2928854e331b7eec9593994b91cd14a037cf8c41110a459dedd23f3b982ff",
+      "source_bytes": 218524,
+      "range_count": 27
+    },
+    {
+      "order": 4,
+      "title": "Legal theory",
+      "range_map": "/machine-reading/04.json",
+      "bytes": 2991,
+      "sha256": "79efc76e4d5fd8c62e5c2e64d4f31a62d519021e9fb4cb59ee3d0394e7884cce",
+      "source_bytes": 114691,
+      "range_count": 15
+    },
+    {
+      "order": 5,
+      "title": "Architectural blueprints",
+      "range_map": "/machine-reading/05.json",
+      "bytes": 3531,
+      "sha256": "68dcf34c6ac3e4b489e5a23dc41fc5345b781d9b7fc0c11030e188089607ebcb",
+      "source_bytes": 138348,
+      "range_count": 18
+    },
+    {
+      "order": 6,
+      "title": "Gate Zero: foundations and modular axioms",
+      "range_map": "/machine-reading/06.json",
+      "bytes": 2173,
+      "sha256": "84f23f23de069b5e016438e3a877c162d1cc7993ac3e3a707ea21d35c29a3a80",
+      "source_bytes": 71311,
+      "range_count": 10
+    },
+    {
+      "order": 7,
+      "title": "Gate Zero: C2 and C3 closure records",
+      "range_map": "/machine-reading/07.json",
+      "bytes": 3196,
+      "sha256": "93eb646ca7f872ce57772b0df9d7cdb6a1792a0a2e8d7eb58ebd2e73f5ab7c10",
+      "source_bytes": 112211,
+      "range_count": 16
+    },
+    {
+      "order": 8,
+      "title": "Expert-system operations and ordered gates",
+      "range_map": "/machine-reading/08.json",
+      "bytes": 5276,
+      "sha256": "95f78a36336467ec65d9c1a95db57f19fba6418ff5092a7d73a2656b940c8094",
+      "source_bytes": 201385,
+      "range_count": 28
+    },
+    {
+      "order": 9,
+      "title": "xOSG-1 research and verification",
+      "range_map": "/machine-reading/09.json",
+      "bytes": 2345,
+      "sha256": "c6e5767dc31e120b40c4fe596ddd195a90ff5038fe49fe1c79614792a9007285",
+      "source_bytes": 82284,
+      "range_count": 11
+    },
+    {
+      "order": 10,
+      "title": "Public outreach",
+      "range_map": "/machine-reading/10.json",
+      "bytes": 951,
+      "sha256": "67641709d7f63007e1c3da501c0cba1446a8359d983317409601a6d74027d338",
+      "source_bytes": 22109,
+      "range_count": 3
+    },
+    {
+      "order": 11,
+      "title": "Life Inventory: public blank materials",
+      "range_map": "/machine-reading/11.json",
+      "bytes": 4583,
+      "sha256": "500e9774195cbacf707e18161be0d02d2c5256107d2c9dc95de0b7c1194e47ca",
+      "source_bytes": 189946,
+      "range_count": 24
+    }
+  ]
+}

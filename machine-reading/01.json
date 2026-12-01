@@ -1,0 +1,102 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "Research ethics and provenance",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/01-research-ethics-and-provenance.md",
+    "bytes": 118720,
+    "sha256": "f9ab0570eee52c66603fbdb26307c8f69d1c7cc6328dd8d8ebbbd603b1f22c4d"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 7681,
+      "bytes": 7682,
+      "sha256": "c818fe24ce6564d3737dcedd84a97352627bff7253c9714a3c532f3eb1b78ed7"
+    },
+    {
+      "first_byte": 7682,
+      "last_byte": 15540,
+      "bytes": 7859,
+      "sha256": "90e4ca024ae52bc09c1d4fafc2c5582b623fbdf5584db36b15e4e42a96562951"
+    },
+    {
+      "first_byte": 15541,
+      "last_byte": 23589,
+      "bytes": 8049,
+      "sha256": "899bfaa24d7a2bf713d8d70761d14d61ee5252026c228daade69e92daf7524ef"
+    },
+    {
+      "first_byte": 23590,
+      "last_byte": 31549,
+      "bytes": 7960,
+      "sha256": "66a1803e59a58be32007dc0da8fe96888c688dc1dbdb7c1a9fa73aa1c04449ca"
+    },
+    {
+      "first_byte": 31550,
+      "last_byte": 39531,
+      "bytes": 7982,
+      "sha256": "cbc66f9a416aaad64a692e034b49694d9e0d16409c81ada91de67bbc8643a918"
+    },
+    {
+      "first_byte": 39532,
+      "last_byte": 47699,
+      "bytes": 8168,
+      "sha256": "3888fdcac2fdf8f2b3a53931946d12907b36c5188d566ee7ce63da6d3bdf3bc3"
+    },
+    {
+      "first_byte": 47700,
+      "last_byte": 55886,
+      "bytes": 8187,
+      "sha256": "361bd455721a86a939a41f5def87d1a9bc4ce5542eedd50062385b48c8f23ec2"
+    },
+    {
+      "first_byte": 55887,
+      "last_byte": 64066,
+      "bytes": 8180,
+      "sha256": "1e9d296b37b811673b87fc4f476319b399f0e8149195bbe8fc41aa814178231b"
+    },
+    {
+      "first_byte": 64067,
+      "last_byte": 71970,
+      "bytes": 7904,
+      "sha256": "89a82a50b5e0c14e8e60f114d35fbbb08a0b59f7e210e2080d401a663f97dd95"
+    },
+    {
+      "first_byte": 71971,
+      "last_byte": 80117,
+      "bytes": 8147,
+      "sha256": "32b66fb1a213b59a441c5b8e5e49521f564fc5e952f6dc34d992f5db5e72aee4"
+    },
+    {
+      "first_byte": 80118,
+      "last_byte": 88142,
+      "bytes": 8025,
+      "sha256": "68d6f391e53408fdea775238301399ee022a42a15de14edce889f66f7de6c70d"
+    },
+    {
+      "first_byte": 88143,
+      "last_byte": 96221,
+      "bytes": 8079,
+      "sha256": "ef6f43d05f40a8ee35d5f2ecce0baa6891c75bbffab4ba846b5cfc1c877116d4"
+    },
+    {
+      "first_byte": 96222,
+      "last_byte": 104220,
+      "bytes": 7999,
+      "sha256": "6ee35ada77c2870b84d029fc9cafaec204bb84cf955e9b687398667f348c26ce"
+    },
+    {
+      "first_byte": 104221,
+      "last_byte": 112190,
+      "bytes": 7970,
+      "sha256": "0f4dde60e9fe0fd92a499ff4df9da5a037d89319066af1a09a687ecc87291ff5"
+    },
+    {
+      "first_byte": 112191,
+      "last_byte": 118719,
+      "bytes": 6529,
+      "sha256": "ae6ae7bfef8308d354260ab37679fd106ed02178e0ba3a81609bf76c14298875"
+    }
+  ]
+}

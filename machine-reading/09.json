@@ -1,0 +1,78 @@
+{
+  "schema": "repository-reference-ranges/1",
+  "title": "xOSG-1 research and verification",
+  "source": {
+    "url": "https://raw.githubusercontent.com/alia-june/this-repository-machine-interface/c0a234fb76787670f621360549dba66c606bcbe1/reference/ethical-and-intellectual-theory/chunks/09-xosg-1-research-and-verification.md",
+    "bytes": 82284,
+    "sha256": "89865fbb45b6f5d3a9030aac82d8dd064ac22a43ce0be4605903a68071be7bb9"
+  },
+  "max_range_bytes": 8192,
+  "ranges": [
+    {
+      "first_byte": 0,
+      "last_byte": 8083,
+      "bytes": 8084,
+      "sha256": "8c846360322b5def819b37b5789c5d6a8e6aefaa2b3ac0abd48cba55c3ab532a"
+    },
+    {
+      "first_byte": 8084,
+      "last_byte": 16259,
+      "bytes": 8176,
+      "sha256": "ee39381553da284d3fb3732d0cdaf2e087cbc0cb6edb5de3aee94ce289dda35a"
+    },
+    {
+      "first_byte": 16260,
+      "last_byte": 23207,
+      "bytes": 6948,
+      "sha256": "5d6941d6886cb4b27e0515f40fdae22b905bccf72f28d852480e356ac18895f1"
+    },
+    {
+      "first_byte": 23208,
+      "last_byte": 29326,
+      "bytes": 6119,
+      "sha256": "a1f0ae6b89350b8477adbc2df711ea75ed7f0abcb8e0723d2f6015d953918a40"
+    },
+    {
+      "first_byte": 29327,
+      "last_byte": 37271,
+      "bytes": 7945,
+      "sha256": "bb7c98a61656e1cb97215fa97197a793c1295ee2644dfccadebf4ee059b5899f"
+    },
+    {
+      "first_byte": 37272,
+      "last_byte": 44813,
+      "bytes": 7542,
+      "sha256": "532e2bd52c2999b4c18feb39f5a820077de7f90f5e3be3abf07ff3e674a11a13"
+    },
+    {
+      "first_byte": 44814,
+      "last_byte": 52835,
+      "bytes": 8022,
+      "sha256": "707b7be7556d753bd636886bc80bafecb586b3d20dfa5f6b449f5e7d805d0f1f"
+    },
+    {
+      "first_byte": 52836,
+      "last_byte": 60836,
+      "bytes": 8001,
+      "sha256": "3af6beba1be956842937c041425715d4c7fd6d8147112c74728e28e342fcd3ec"
+    },
+    {
+      "first_byte": 60837,
+      "last_byte": 68765,
+      "bytes": 7929,
+      "sha256": "85176063a51982a116d69d0e2e4e0f9c64b0e963c7146fac91267e3796a15aff"
+    },
+    {
+      "first_byte": 68766,
+      "last_byte": 76062,
+      "bytes": 7297,
+      "sha256": "76e0e1c41e34a7b1d5bfce63f44483863f55d4afd84de904296427a4fd6204e8"
+    },
+    {
+      "first_byte": 76063,
+      "last_byte": 82283,
+      "bytes": 6221,
+      "sha256": "2c9b06efbdcbe07c23d954dc1c193cd1c809e993466a6273cdd9c118bc59cad0"
+    }
+  ]
+}
