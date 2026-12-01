@@ -1,0 +1,160 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/ethical-and-intellectual-theory",
+  "repository_url": "https://github.com/alia-june/ethical-and-intellectual-theory",
+  "revision": "8c567690baaf223b39495d198f3d3f627366113d",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Start / research map",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "legal-theory",
+      "path": "legal-theory",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/legal-theory",
+      "entries": [
+        {
+          "title": "Legal Theory index",
+          "path": "legal-theory/README.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/legal-theory/README.md"
+        }
+      ],
+      "areas": [
+        {
+          "name": "knowledge-antithesis",
+          "path": "legal-theory/knowledge-antithesis",
+          "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/legal-theory/knowledge-antithesis",
+          "entries": [
+            {
+              "title": "Knowledge Antithesis",
+              "path": "legal-theory/knowledge-antithesis/README.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/legal-theory/knowledge-antithesis/README.md"
+            }
+          ],
+          "areas": []
+        },
+        {
+          "name": "condition-capture-and-defeat",
+          "path": "legal-theory/condition-capture-and-defeat",
+          "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/legal-theory/condition-capture-and-defeat",
+          "entries": [
+            {
+              "title": "Condition Capture and Defeat",
+              "path": "legal-theory/condition-capture-and-defeat/README.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/legal-theory/condition-capture-and-defeat/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "blue-prints",
+      "path": "blue-prints",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/blue-prints",
+      "entries": [
+        {
+          "title": "Blueprint index",
+          "path": "blue-prints/README.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/README.md"
+        },
+        {
+          "title": "Lunar Flower Seed: Gates 1–7 (proposed)",
+          "path": "blue-prints/LUNAR_FLOWER_AI_SEED_EXPERT_SYSTEM_CONTRACT.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/LUNAR_FLOWER_AI_SEED_EXPERT_SYSTEM_CONTRACT.md"
+        }
+      ],
+      "areas": [
+        {
+          "name": "governed-meaning-and-action",
+          "path": "blue-prints/governed-meaning-and-action",
+          "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/governed-meaning-and-action",
+          "entries": [
+            {
+              "title": "Governed Meaning and Action",
+              "path": "blue-prints/governed-meaning-and-action/README.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/governed-meaning-and-action/README.md"
+            }
+          ],
+          "areas": []
+        },
+        {
+          "name": "gates",
+          "path": "blue-prints/gates",
+          "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/gates",
+          "entries": [
+            {
+              "title": "xOSG-1 Operations Contract: seven ordered gates (proposed)",
+              "path": "blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md"
+            },
+            {
+              "title": "Ordered-clearance erratum (25 November 2026)",
+              "path": "blue-prints/gates/ERRATA_2026-11-25_ORDERED_CLEARANCE_ALPHA_LOCK.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/gates/ERRATA_2026-11-25_ORDERED_CLEARANCE_ALPHA_LOCK.md"
+            },
+            {
+              "title": "Gate Zero and current gate research index",
+              "path": "blue-prints/gates/README.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/blue-prints/gates/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    },
+    {
+      "name": "research-ethics",
+      "path": "research-ethics",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/research-ethics",
+      "entries": [
+        {
+          "title": "Research ethics doctrine",
+          "path": "research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/research-ethics/SELF_DOCTRINE_EXTENDED.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "programming-doctrine",
+      "path": "programming-doctrine",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/programming-doctrine",
+      "entries": [
+        {
+          "title": "Programming doctrine",
+          "path": "programming-doctrine/HUMAN_DOCTRINE.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/programming-doctrine/HUMAN_DOCTRINE.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "outreach",
+      "path": "outreach",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/outreach",
+      "entries": [],
+      "areas": [
+        {
+          "name": "reshade",
+          "path": "outreach/reshade",
+          "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/outreach/reshade",
+          "entries": [
+            {
+              "title": "ReShade research guidance",
+              "path": "outreach/reshade/README.md",
+              "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/outreach/reshade/README.md"
+            }
+          ],
+          "areas": []
+        }
+      ]
+    }
+  ]
+}

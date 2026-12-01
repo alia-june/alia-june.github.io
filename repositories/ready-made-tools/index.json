@@ -1,0 +1,70 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/ready-made-tools",
+  "repository_url": "https://github.com/alia-june/ready-made-tools",
+  "revision": "4c97b9e3fc35de78c971b5314f398e23a2314b1c",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Tool directory and licenses",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/ready-made-tools/blob/4c97b9e3fc35de78c971b5314f398e23a2314b1c/README.md"
+    }
+  ],
+  "areas": [
+    {
+      "name": "image-data-transformation-tools",
+      "path": "image-data-transformation-tools",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/4c97b9e3fc35de78c971b5314f398e23a2314b1c/image-data-transformation-tools",
+      "entries": [
+        {
+          "title": "Image conversion and metadata tools",
+          "path": "image-data-transformation-tools/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/4c97b9e3fc35de78c971b5314f398e23a2314b1c/image-data-transformation-tools/README.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "lattice-image-data-adapter",
+      "path": "lattice-image-data-adapter",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/4c97b9e3fc35de78c971b5314f398e23a2314b1c/lattice-image-data-adapter",
+      "entries": [
+        {
+          "title": "Lattice image-data adapter",
+          "path": "lattice-image-data-adapter/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/4c97b9e3fc35de78c971b5314f398e23a2314b1c/lattice-image-data-adapter/README.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "code-lexigraph",
+      "path": "code-lexigraph",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/4c97b9e3fc35de78c971b5314f398e23a2314b1c/code-lexigraph",
+      "entries": [
+        {
+          "title": "Code-Lexigraph 0.1.0 source kit",
+          "path": "code-lexigraph/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/4c97b9e3fc35de78c971b5314f398e23a2314b1c/code-lexigraph/README.md"
+        }
+      ],
+      "areas": []
+    },
+    {
+      "name": "nlp-offline-interpreter",
+      "path": "nlp-offline-interpreter",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/4c97b9e3fc35de78c971b5314f398e23a2314b1c/nlp-offline-interpreter",
+      "entries": [
+        {
+          "title": "NLP Offline Interpreter 0.1.1rc1 source kit",
+          "path": "nlp-offline-interpreter/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/4c97b9e3fc35de78c971b5314f398e23a2314b1c/nlp-offline-interpreter/README.md"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "account-repository-navigation/1",
+  "owner": "alia-june",
+  "mode": "REFERENCE_ONLY",
+  "research_catalog": "https://alia-june.github.io/research-index.json",
+  "machine_doorway": "https://alia-june.github.io/machine-doorway.json",
+  "coverage": "All public repositories on this account; each repository map lists selected public sub-areas and source entries.",
+  "repository_count": 7,
+  "repositories": [
+    {
+      "repository": "alia-june/ethical-and-intellectual-theory",
+      "title": "ethical-and-intellectual-theory",
+      "repository_url": "https://github.com/alia-june/ethical-and-intellectual-theory",
+      "revision": "8c567690baaf223b39495d198f3d3f627366113d",
+      "map_url": "https://alia-june.github.io/repositories/ethical-and-intellectual-theory/index.json"
+    },
+    {
+      "repository": "alia-june/xOSG-prototype",
+      "title": "xOSG-prototype",
+      "repository_url": "https://github.com/alia-june/xOSG-prototype",
+      "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+      "map_url": "https://alia-june.github.io/repositories/xosg-prototype/index.json"
+    },
+    {
+      "repository": "alia-june/Lunar-Flower",
+      "title": "Lunar-Flower",
+      "repository_url": "https://github.com/alia-june/Lunar-Flower",
+      "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+      "map_url": "https://alia-june.github.io/repositories/lunar-flower/index.json"
+    },
+    {
+      "repository": "alia-june/this-repository-machine-interface",
+      "title": "this-repository-machine-interface",
+      "repository_url": "https://github.com/alia-june/this-repository-machine-interface",
+      "revision": "c0a234fb76787670f621360549dba66c606bcbe1",
+      "map_url": "https://alia-june.github.io/repositories/this-repository-machine-interface/index.json"
+    },
+    {
+      "repository": "alia-june/alia-june.github.io",
+      "title": "alia-june.github.io",
+      "repository_url": "https://github.com/alia-june/alia-june.github.io",
+      "revision": "cbaeb5b99f93e9526bf0173e570368cf827fad9a",
+      "map_url": "https://alia-june.github.io/repositories/alia-june.github.io/index.json"
+    },
+    {
+      "repository": "alia-june/xOSG-Orchestration",
+      "title": "xOSG Orchestration",
+      "repository_url": "https://github.com/alia-june/xOSG-Orchestration",
+      "revision": "8a9c5ea591fdc5d8936ee4d618ee54a67f67688d",
+      "map_url": "https://alia-june.github.io/repositories/xosg-orchestration/index.json"
+    },
+    {
+      "repository": "alia-june/ready-made-tools",
+      "title": "Ready-Made Tools",
+      "repository_url": "https://github.com/alia-june/ready-made-tools",
+      "revision": "4c97b9e3fc35de78c971b5314f398e23a2314b1c",
+      "map_url": "https://alia-june.github.io/repositories/ready-made-tools/index.json"
+    }
+  ]
+}
