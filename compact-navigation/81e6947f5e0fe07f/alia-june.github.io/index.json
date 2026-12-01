@@ -1,0 +1,68 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/alia-june.github.io",
+  "repository_url": "https://github.com/alia-june/alia-june.github.io",
+  "revision": "cbaeb5b99f93e9526bf0173e570368cf827fad9a",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public entry points grouped by their real repository directories. A map is not an exhaustive file inventory or permission to execute.",
+  "entries": [
+    {
+      "title": "Site home",
+      "path": "index.html",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/index.html"
+    },
+    {
+      "title": "Research directory",
+      "path": "research.html",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/research.html"
+    },
+    {
+      "title": "Machine discovery",
+      "path": "machine.html",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine.html"
+    },
+    {
+      "title": "Structured catalog",
+      "path": "research-index.json",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/research-index.json",
+      "raw_json_url": "https://raw.githubusercontent.com/alia-june/alia-june.github.io/cbaeb5b99f93e9526bf0173e570368cf827fad9a/research-index.json",
+      "source_bytes": 22985,
+      "source_sha256": "1bd39eff67de0afa529993205ec8339763e3e12d95e1b86718e8a15cdba12431"
+    },
+    {
+      "title": "Index audit and evidence limits",
+      "path": "INDEX_AUDIT_2026-11-23.md",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/INDEX_AUDIT_2026-11-23.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/alia-june.github.io/cbaeb5b99f93e9526bf0173e570368cf827fad9a/INDEX_AUDIT_2026-11-23.md",
+      "source_bytes": 4927,
+      "source_sha256": "6726850d5df67f6cbba04cc6c168249d8b9b6b8778006a169cf152227a194099"
+    },
+    {
+      "title": "Pinned machine doorway",
+      "path": "machine-doorway.json",
+      "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine-doorway.json",
+      "raw_json_url": "https://raw.githubusercontent.com/alia-june/alia-june.github.io/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine-doorway.json",
+      "source_bytes": 1624,
+      "source_sha256": "4f37b332163bebbb9d57951c5cd5304ef9ff0ab8c4df1b930e0d79399a6e444e"
+    }
+  ],
+  "areas": [
+    {
+      "name": "machine-reading",
+      "path": "machine-reading",
+      "browse_url": "https://github.com/alia-june/alia-june.github.io/tree/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine-reading",
+      "entries": [
+        {
+          "title": "Bounded theory reading tier",
+          "path": "machine-reading/index.json",
+          "url": "https://github.com/alia-june/alia-june.github.io/blob/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine-reading/index.json",
+          "raw_json_url": "https://raw.githubusercontent.com/alia-june/alia-june.github.io/cbaeb5b99f93e9526bf0173e570368cf827fad9a/machine-reading/index.json",
+          "source_bytes": 3928,
+          "source_sha256": "b49487fcd3d8d892383c8b6cf3283a211fba9990ae0804ca44925f84240e8dc8"
+        }
+      ],
+      "areas": []
+    }
+  ]
+}

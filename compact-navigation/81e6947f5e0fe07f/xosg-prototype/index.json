@@ -1,0 +1,61 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "alia-june/xOSG-prototype",
+  "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://alia-june.github.io/repositories/xosg-prototype/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/xosg-prototype/page-01.json",
+      "bytes": 7957,
+      "sha256": "2f3a116fe288f8214f968ef819424034417427b594997be1ebadb31d83902954",
+      "area_paths": [
+        ".",
+        "Naked Shell",
+        "Naked Shell/interfaces",
+        "Naked Shell/interfaces/scaffold-walker",
+        "Naked Shell/interfaces/cli-text-engine",
+        "docs",
+        "docs/xosg",
+        "syn-xOSG-0",
+        "Instrumentation",
+        "mill-factory",
+        "code-lexigraph"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/xosg-prototype/page-02.json",
+      "bytes": 8097,
+      "sha256": "0bd16aaefb168062bac6a647f7fdfc9b1bffb90561adcc6b45ed8f5e49e628a1",
+      "area_paths": [
+        "nlp-development-suite",
+        "nlp-development-suite/projects",
+        "nlp-development-suite/projects/file-atlas",
+        "nlp-development-suite/projects/lexicon-atlas",
+        "nlp-development-suite/projects/lexicon-core",
+        "nlp-development-suite/projects/natural-language-front-end",
+        "xosg-0-math-sc0",
+        "syn-etabit-transformer-textual",
+        "sf-amorph-data-drive",
+        "etabit-schema"
+      ]
+    },
+    {
+      "page": 3,
+      "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/xosg-prototype/page-03.json",
+      "bytes": 6367,
+      "sha256": "c4e1b0b247f1e3b21db721ebcac42badbe68168554f3b4948f6f257150a73850",
+      "area_paths": [
+        "gfx-form-engine",
+        "semantic-symbol-interpreter",
+        "holoquary",
+        "governed-microserver-transmigration",
+        "universal-program-wrapper",
+        "amorphous-durable-ai-workspace"
+      ]
+    }
+  ]
+}

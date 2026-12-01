@@ -1,0 +1,37 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "alia-june/ethical-and-intellectual-theory",
+  "revision": "8c567690baaf223b39495d198f3d3f627366113d",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://alia-june.github.io/repositories/ethical-and-intellectual-theory/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/ethical-and-intellectual-theory/page-01.json",
+      "bytes": 8094,
+      "sha256": "26de6470a6d492293bab4215231438a51bf82f4f7692b2e3429e044a7c7e1e39",
+      "area_paths": [
+        ".",
+        "legal-theory",
+        "legal-theory/knowledge-antithesis",
+        "legal-theory/condition-capture-and-defeat",
+        "blue-prints",
+        "blue-prints/governed-meaning-and-action",
+        "blue-prints/gates"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/ethical-and-intellectual-theory/page-02.json",
+      "bytes": 2998,
+      "sha256": "cd4497f3f6df34f6f0720c3d52c5f349892ca495b3488faa748040e19af2aa99",
+      "area_paths": [
+        "research-ethics",
+        "programming-doctrine",
+        "outreach",
+        "outreach/reshade"
+      ]
+    }
+  ]
+}

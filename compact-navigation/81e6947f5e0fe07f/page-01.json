@@ -1,0 +1,78 @@
+{
+  "schema": "account-compact-navigation-page/1",
+  "owner": "alia-june",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "repositories": [
+    {
+      "repository": "alia-june/ethical-and-intellectual-theory",
+      "revision": "8c567690baaf223b39495d198f3d3f627366113d",
+      "map_kind": "PAGED",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/ethical-and-intellectual-theory/index.json",
+        "bytes": 1270,
+        "sha256": "189001f347c75f6e3cd1110b0b91aa579b5831348b01781eaeab97fd9e351a2a"
+      }
+    },
+    {
+      "repository": "alia-june/xOSG-prototype",
+      "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+      "map_kind": "PAGED",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/xosg-prototype/index.json",
+        "bytes": 2082,
+        "sha256": "00e5a65229baf46ee4ce1e3f4879f7079bd4599744a84ac83755840bd42e2386"
+      }
+    },
+    {
+      "repository": "alia-june/Lunar-Flower",
+      "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+      "map_kind": "PAGED",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/lunar-flower/index.json",
+        "bytes": 1411,
+        "sha256": "a32d13e7f69e537952d93b788360b780fb8c0d5462861d0bf2de31dd5bf0c7aa"
+      }
+    },
+    {
+      "repository": "alia-june/this-repository-machine-interface",
+      "revision": "c0a234fb76787670f621360549dba66c606bcbe1",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/this-repository-machine-interface/index.json",
+        "bytes": 7051,
+        "sha256": "5bc9df95d7fb3dca2b8895ae0d3dbb042974eb32995848434bd9716923580e16"
+      }
+    },
+    {
+      "repository": "alia-june/alia-june.github.io",
+      "revision": "cbaeb5b99f93e9526bf0173e570368cf827fad9a",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/alia-june.github.io/index.json",
+        "bytes": 3369,
+        "sha256": "bbbe89f4fbcf6edcfc462ea120f382fae69f2e7c04f08758eaf558ec378b9bca"
+      }
+    },
+    {
+      "repository": "alia-june/xOSG-Orchestration",
+      "revision": "8a9c5ea591fdc5d8936ee4d618ee54a67f67688d",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/xosg-orchestration/index.json",
+        "bytes": 2738,
+        "sha256": "0a88913cea885e890a3895f37bc415ab3dfdb6479eae017ee49ad683cece705a"
+      }
+    },
+    {
+      "repository": "alia-june/ready-made-tools",
+      "revision": "4c97b9e3fc35de78c971b5314f398e23a2314b1c",
+      "map_kind": "DIRECT",
+      "map": {
+        "url": "https://alia-june.github.io/compact-navigation/81e6947f5e0fe07f/ready-made-tools/index.json",
+        "bytes": 4329,
+        "sha256": "97ab843252c693ce6c88e1cd66aff497ad5558e3d513a87e8c0c172a3656bbc0"
+      }
+    }
+  ]
+}

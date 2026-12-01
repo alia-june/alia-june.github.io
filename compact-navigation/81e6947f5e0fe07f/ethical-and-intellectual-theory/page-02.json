@@ -1,0 +1,60 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/ethical-and-intellectual-theory",
+  "revision": "8c567690baaf223b39495d198f3d3f627366113d",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "research-ethics",
+      "entries": [
+        {
+          "title": "Research ethics doctrine",
+          "path": "research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ethical-and-intellectual-theory/8c567690baaf223b39495d198f3d3f627366113d/research-ethics/SELF_DOCTRINE_EXTENDED.md",
+          "source_bytes": 52479,
+          "source_sha256": "809bcd78c2175270aa2510df6aca3b60d63c1d89691bbeaa022b3eeb2b5c8e81"
+        }
+      ],
+      "name": "research-ethics",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/research-ethics"
+    },
+    {
+      "path": "programming-doctrine",
+      "entries": [
+        {
+          "title": "Programming doctrine",
+          "path": "programming-doctrine/HUMAN_DOCTRINE.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/programming-doctrine/HUMAN_DOCTRINE.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ethical-and-intellectual-theory/8c567690baaf223b39495d198f3d3f627366113d/programming-doctrine/HUMAN_DOCTRINE.md",
+          "source_bytes": 210333,
+          "source_sha256": "bd081a855af8ee51829dee9362e79411ef7c81f3bb898ff7ed38fd9983bf4096"
+        }
+      ],
+      "name": "programming-doctrine",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/programming-doctrine"
+    },
+    {
+      "path": "outreach",
+      "entries": [],
+      "name": "outreach",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/outreach"
+    },
+    {
+      "path": "outreach/reshade",
+      "entries": [
+        {
+          "title": "ReShade research guidance",
+          "path": "outreach/reshade/README.md",
+          "url": "https://github.com/alia-june/ethical-and-intellectual-theory/blob/8c567690baaf223b39495d198f3d3f627366113d/outreach/reshade/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ethical-and-intellectual-theory/8c567690baaf223b39495d198f3d3f627366113d/outreach/reshade/README.md",
+          "source_bytes": 7016,
+          "source_sha256": "9a27389edbfc6bae383ca432d589865d6d896314500f2a1aa93743796b1a3406"
+        }
+      ],
+      "name": "reshade",
+      "browse_url": "https://github.com/alia-june/ethical-and-intellectual-theory/tree/8c567690baaf223b39495d198f3d3f627366113d/outreach/reshade"
+    }
+  ]
+}

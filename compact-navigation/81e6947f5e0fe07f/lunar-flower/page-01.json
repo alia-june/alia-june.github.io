@@ -1,0 +1,143 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/Lunar-Flower",
+  "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "",
+      "entries": [
+        {
+          "title": "Project homepage and builds",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/README.md",
+          "source_bytes": 8391,
+          "source_sha256": "c861b05eda98273e24c30849ca49db9ccedcf595ad5d574e358ffadf47d8c7a8"
+        },
+        {
+          "title": "Heuristic landing pad",
+          "path": "ai.landing.pad.json",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/ai.landing.pad.json",
+          "raw_json_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/ai.landing.pad.json",
+          "source_bytes": 49690,
+          "source_sha256": "24aa0c0ac51a64382f17a53025b988191151bda60067b0d2b55bb28f9d812111"
+        },
+        {
+          "title": "Compact AI germ",
+          "path": "ai.landing.pad.low-mem.json",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/ai.landing.pad.low-mem.json",
+          "raw_json_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/ai.landing.pad.low-mem.json",
+          "source_bytes": 1502,
+          "source_sha256": "ab54f51d92d0f12364926210ca9effdc75314adc4097dddf97264bd6b0b2211f"
+        }
+      ]
+    },
+    {
+      "path": "Twin-Lanterns",
+      "entries": [
+        {
+          "title": "Twin Lanterns overview",
+          "path": "Twin-Lanterns/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/README.md",
+          "source_bytes": 18874,
+          "source_sha256": "98ee80c616291a30bd819641d5d6a914d947b5be02e8e84435c88cd312da8134"
+        }
+      ],
+      "name": "Twin-Lanterns",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns"
+    },
+    {
+      "path": "Twin-Lanterns/Cracked-Crystal",
+      "entries": [
+        {
+          "title": "Cracked Crystal setup",
+          "path": "Twin-Lanterns/Cracked-Crystal/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal/README.md",
+          "source_bytes": 2725,
+          "source_sha256": "8a4e5fcec3523afa75ef897c482d87ae4c50496d12fb659365b1c6f23143a0f0"
+        }
+      ],
+      "name": "Cracked-Crystal",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal"
+    },
+    {
+      "path": "Twin-Lanterns/API",
+      "entries": [
+        {
+          "title": "API overview",
+          "path": "Twin-Lanterns/API/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API/README.md",
+          "source_bytes": 1344,
+          "source_sha256": "e7b7a15942fb1e844a1f3e1bbba6852aca77ff496820a9ae41a6a91d767bf910"
+        }
+      ],
+      "name": "API",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API"
+    },
+    {
+      "path": "Twin-Lanterns/Bounce-Lab",
+      "entries": [
+        {
+          "title": "Bounce-Lab overview",
+          "path": "Twin-Lanterns/Bounce-Lab/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Bounce-Lab/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Bounce-Lab/README.md",
+          "source_bytes": 6605,
+          "source_sha256": "d401a3f097fab0a8ae4dfc3dd1bb2ce42af8efb71e0c5d6d3ed35128c80c6443"
+        }
+      ],
+      "name": "Bounce-Lab",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Bounce-Lab"
+    },
+    {
+      "path": "Twin-Lanterns/Direction-Lab",
+      "entries": [
+        {
+          "title": "Direction-Lab overview",
+          "path": "Twin-Lanterns/Direction-Lab/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Direction-Lab/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Direction-Lab/README.md",
+          "source_bytes": 5550,
+          "source_sha256": "d3ab863847809d1cff29ed576c9f4bf564d92db46c2ff33dd9d5d07eb0589c36"
+        }
+      ],
+      "name": "Direction-Lab",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Direction-Lab"
+    },
+    {
+      "path": "Twin-Lanterns/Fidelity-Overdrive",
+      "entries": [
+        {
+          "title": "Fidelity-Overdrive overview",
+          "path": "Twin-Lanterns/Fidelity-Overdrive/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Fidelity-Overdrive/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Fidelity-Overdrive/README.md",
+          "source_bytes": 6071,
+          "source_sha256": "07fdc648cc27546d86ba449587b40abdda1f96807a2bb2a1f7666a4479f0d808"
+        }
+      ],
+      "name": "Fidelity-Overdrive",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Fidelity-Overdrive"
+    },
+    {
+      "path": "Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha",
+      "entries": [
+        {
+          "title": "Full-Resolution-Dual-Ray-Alpha overview",
+          "path": "Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha/README.md",
+          "url": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/Lunar-Flower/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha/README.md",
+          "source_bytes": 18228,
+          "source_sha256": "9b6582ae6cbbd4609e248184e66a895879eebc2e748311a400473c22a364e916"
+        }
+      ],
+      "name": "Full-Resolution-Dual-Ray-Alpha",
+      "browse_url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Full-Resolution-Dual-Ray-Alpha"
+    }
+  ]
+}

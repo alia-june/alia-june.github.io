@@ -1,0 +1,115 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/xOSG-prototype",
+  "revision": "e23c92ef930715065dcf59f1f91dfa629eb66795",
+  "page": 3,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "gfx-form-engine",
+      "entries": [
+        {
+          "title": "GFX Form Engine",
+          "path": "gfx-form-engine/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine/README.md",
+          "source_bytes": 6053,
+          "source_sha256": "839224bdd784d2df6647e3cfd2e5b66355c9b3244596969537180a891a2377ea"
+        }
+      ],
+      "name": "gfx-form-engine",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/gfx-form-engine"
+    },
+    {
+      "path": "semantic-symbol-interpreter",
+      "entries": [
+        {
+          "title": "Semantic Symbol Interpreter",
+          "path": "semantic-symbol-interpreter/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter/README.md",
+          "source_bytes": 6708,
+          "source_sha256": "01f65b6939b5d31fff87ebf02c0431b52e43f4cde982037b18db81a579905d26"
+        }
+      ],
+      "name": "semantic-symbol-interpreter",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/semantic-symbol-interpreter"
+    },
+    {
+      "path": "holoquary",
+      "entries": [
+        {
+          "title": "Holoquary",
+          "path": "holoquary/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary/README.md",
+          "source_bytes": 28855,
+          "source_sha256": "e85f85349ab38163947ba0f1f977c6076f6f8328fffdd62e41c585fe971f89d8"
+        }
+      ],
+      "name": "holoquary",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/holoquary"
+    },
+    {
+      "path": "governed-microserver-transmigration",
+      "entries": [
+        {
+          "title": "Governed Microserver Transmigration",
+          "path": "governed-microserver-transmigration/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration/README.md",
+          "source_bytes": 9038,
+          "source_sha256": "7ae998a465e7d8a197c2d931bc5bc24ba4dae29efe4313e3ffab028033afbcd0"
+        }
+      ],
+      "name": "governed-microserver-transmigration",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/governed-microserver-transmigration"
+    },
+    {
+      "path": "universal-program-wrapper",
+      "entries": [
+        {
+          "title": "Universal Program Wrapper 0.1.1 (standalone reference)",
+          "path": "universal-program-wrapper/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/README.md",
+          "source_bytes": 3429,
+          "source_sha256": "fb161115e0c17ebc174af7da40a267e6fb73a01751526b4b28c6075d2beadbd5"
+        },
+        {
+          "title": "UPW publication and implementation limits",
+          "path": "universal-program-wrapper/PUBLICATION_NOTES.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/PUBLICATION_NOTES.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/PUBLICATION_NOTES.md",
+          "source_bytes": 5710,
+          "source_sha256": "7ba625bf29b17896e4f0c08f796d14c6c34b7572d1e69e8fe570052e1f6b3dc8"
+        },
+        {
+          "title": "UPW 0.1.1 repair validation and limits",
+          "path": "universal-program-wrapper/REPAIR_VALIDATION.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/REPAIR_VALIDATION.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper/REPAIR_VALIDATION.md",
+          "source_bytes": 3092,
+          "source_sha256": "66eb8a067922d01cca4642f298d4c065b88282c91800f5562930de919c88e360"
+        }
+      ],
+      "name": "universal-program-wrapper",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/universal-program-wrapper"
+    },
+    {
+      "path": "amorphous-durable-ai-workspace",
+      "entries": [
+        {
+          "title": "amorphous-durable-ai-workspace overview",
+          "path": "amorphous-durable-ai-workspace/README.md",
+          "url": "https://github.com/alia-june/xOSG-prototype/blob/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/xOSG-prototype/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace/README.md",
+          "source_bytes": 19903,
+          "source_sha256": "053cb669699da37d5e80d7f5bf8897f1c1787f18e2ad4130bc31c00d56fbd2de"
+        }
+      ],
+      "name": "amorphous-durable-ai-workspace",
+      "browse_url": "https://github.com/alia-june/xOSG-prototype/tree/e23c92ef930715065dcf59f1f91dfa629eb66795/amorphous-durable-ai-workspace"
+    }
+  ]
+}
