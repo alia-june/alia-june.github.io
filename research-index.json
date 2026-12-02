@@ -1,9 +1,9 @@
 {
   "schema": "alia-june.public-research-index.v1",
-  "snapshot_date": "2026-11-30",
+  "snapshot_date": "2026-12-02",
   "owner": "alia-june",
   "scope": "Public repository entry points only; private repositories, credentials, personal preservation data and unpublished work are excluded.",
-  "coverage": "Curated index of the public repositories and their principal published entry points. Not an exhaustive enumeration of every file, branch, release or commit.",
+  "coverage": "Curated index of the public repositories and their principal published entry points. Not an exhaustive enumeration of every file, branch, release or commit. December 2 update is scoped to Ready-Made Tools; other entries retain their individual source check dates.",
   "authoritative_policy": "Each linked repository and document governs its own source, scope, evidence status, rights, and revision. A discovery link confers no right to ingest restricted material, execute code, adopt findings, or bypass consent/production gates.",
   "research_method": "Read originals; resolve live repository refs; preserve provenance and license; distinguish speculation, historical records, verified tests, and authorized deployment. No person-level methodological fingerprint mining without consent.",
   "unresolved": "Live deployment, link availability outside GitHub, version freshness of pinned historical maps, and technical fitness require separate verification.",
@@ -446,8 +446,8 @@
       "repository_url": "https://github.com/alia-june/ready-made-tools",
       "title": "Ready-Made Tools",
       "public": true,
-      "subject": "Local Python tools for image derivatives, inspectable code construction and structural text analysis",
-      "evidence_boundary": "Code-Lexigraph does not run generated Python. The NLP basic tool and Lattice image adapter prepare data without granting execution authority.",
+      "subject": "Offline Python tools, inspectable source kits, bounded recovery utilities and experimental research",
+      "evidence_boundary": "The Lattice adapter runs offline and packages requests; it does not execute image operations. Recovery utilities are Linux-tested source previews. Handshake, SF API and agentic control research are not production authorization; agentic control must not be deployed. Mocks are paper specifications. See each component for license and evidence scope.",
       "entries": [
         {
           "title": "Tool directory and licenses",
@@ -462,7 +462,7 @@
           "url": "https://github.com/alia-june/ready-made-tools/blob/main/image-data-transformation-tools/README.md"
         },
         {
-          "title": "Lattice image-data adapter",
+          "title": "Lattice image-data adapter — runnable offline request packager",
           "path": "lattice-image-data-adapter/README.md",
           "kind": "guide",
           "url": "https://github.com/alia-june/ready-made-tools/blob/main/lattice-image-data-adapter/README.md"
@@ -478,13 +478,55 @@
           "path": "nlp-offline-interpreter/README.md",
           "kind": "guide",
           "url": "https://github.com/alia-june/ready-made-tools/blob/main/nlp-offline-interpreter/README.md"
+        },
+        {
+          "title": "Recovery Data Tools — seven Linux-tested MIT source previews",
+          "path": "recovery-data-tools/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/recovery-data-tools/README.md"
+        },
+        {
+          "title": "Offline Handshake Review — experimental, non-authorizing",
+          "path": "offline-handshake-review/README.md",
+          "kind": "research",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/offline-handshake-review/README.md"
+        },
+        {
+          "title": "SF API Application — research preview, production locked",
+          "path": "sf-api-application/README.md",
+          "kind": "research",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/sf-api-application/README.md"
+        },
+        {
+          "title": "Barrier Agentic Control v0.19 — isolated research only",
+          "path": "agentic-control/HOWTO.md",
+          "kind": "research",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/agentic-control/HOWTO.md"
+        },
+        {
+          "title": "Barrier Agentic Control R5 — isolated research only",
+          "path": "agentic-control/reductive-r5/HOWTO.md",
+          "kind": "research",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/agentic-control/reductive-r5/HOWTO.md"
+        },
+        {
+          "title": "Ready-made mocks — paper specifications only",
+          "path": "ready-made-mocks/agentic-control/README.md",
+          "kind": "reference",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/ready-made-mocks/agentic-control/README.md"
+        },
+        {
+          "title": "Text-only worked recipes",
+          "path": "examples/README.md",
+          "kind": "guide",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/main/examples/README.md"
         }
       ],
-      "source_commit": "99dc6c4b57857cad3be9a08488ea5ab32c1caee1",
-      "source_checked_on": "2026-11-30"
+      "source_commit": "965c77248f64d73360033b0b191869053842bc0f",
+      "source_checked_on": "2026-12-02"
     }
   ],
-  "previous_snapshot": "snapshots/research-index-2026-11-28.json",
+  "previous_snapshot": "snapshots/research-index-pre-ready-made-tools-2026-12-02.json",
   "gate_version_route": {
     "status": "PROPOSED_NOT_ADOPTED",
     "ordered_gates": 7,
