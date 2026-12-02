@@ -1,0 +1,39 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/ready-made-tools",
+  "revision": "755fbc0a98f2d547a153f5fdeaa61d95e8380e7b",
+  "page": 2,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "name": "ready-made-mocks",
+      "path": "ready-made-mocks",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/ready-made-mocks",
+      "entries": [
+        {
+          "title": "Ready-made mocks — paper specifications only",
+          "path": "ready-made-mocks/agentic-control/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/ready-made-mocks/agentic-control/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/ready-made-mocks/agentic-control/README.md",
+          "source_bytes": 1947,
+          "source_sha256": "eb4aea1a6187775453b2cff8254b82174edd5be043e50a49db936721be4a086e"
+        }
+      ]
+    },
+    {
+      "name": "examples",
+      "path": "examples",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/examples",
+      "entries": [
+        {
+          "title": "Text-only worked recipes",
+          "path": "examples/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/examples/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/examples/README.md",
+          "source_bytes": 3188,
+          "source_sha256": "e43863c2107700c6b6ae80c5e3853373cd1330d7076a1b72f7c951c45a2cbd70"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "repository-navigation-page/1",
+  "repository": "alia-june/ready-made-tools",
+  "revision": "755fbc0a98f2d547a153f5fdeaa61d95e8380e7b",
+  "page": 1,
+  "mode": "REFERENCE_ONLY",
+  "areas": [
+    {
+      "path": "",
+      "entries": [
+        {
+          "title": "Tool directory and licenses",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/README.md",
+          "source_bytes": 10595,
+          "source_sha256": "13b3ee7466e76a7e2b99488b322a185158d702fc7eb8c8445d622aece59ec507"
+        }
+      ]
+    },
+    {
+      "name": "image-data-transformation-tools",
+      "path": "image-data-transformation-tools",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/image-data-transformation-tools",
+      "entries": [
+        {
+          "title": "Image conversion and metadata tools",
+          "path": "image-data-transformation-tools/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/image-data-transformation-tools/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/image-data-transformation-tools/README.md",
+          "source_bytes": 3806,
+          "source_sha256": "b88f7317bab027094d8a0c058b309bdd2ac040f3ddaad81c32a7cabcdbea9257"
+        }
+      ]
+    },
+    {
+      "name": "lattice-image-data-adapter",
+      "path": "lattice-image-data-adapter",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/lattice-image-data-adapter",
+      "entries": [
+        {
+          "title": "Lattice image-data adapter — runnable offline request packager",
+          "path": "lattice-image-data-adapter/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/lattice-image-data-adapter/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/lattice-image-data-adapter/README.md",
+          "source_bytes": 3549,
+          "source_sha256": "2f2a8e0af6489e46a88f95317429a6b19029d3935c2b65f38ffe94d435e1b7c8"
+        }
+      ]
+    },
+    {
+      "name": "code-lexigraph",
+      "path": "code-lexigraph",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/code-lexigraph",
+      "entries": [
+        {
+          "title": "Code-Lexigraph 0.1.0 source kit",
+          "path": "code-lexigraph/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/code-lexigraph/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/code-lexigraph/README.md",
+          "source_bytes": 3178,
+          "source_sha256": "5e4cc6b38043d5eee90f9c0483a9ae0af4105f56585b59e70c4e9e83b8065a37"
+        }
+      ]
+    },
+    {
+      "name": "nlp-offline-interpreter",
+      "path": "nlp-offline-interpreter",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/nlp-offline-interpreter",
+      "entries": [
+        {
+          "title": "NLP Offline Interpreter 0.1.1rc1 source kit",
+          "path": "nlp-offline-interpreter/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/nlp-offline-interpreter/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/nlp-offline-interpreter/README.md",
+          "source_bytes": 3832,
+          "source_sha256": "2b0fa9069efaedd655161107b60a8438e17455328cc6d8e4d9d2d7ae78834dc3"
+        }
+      ]
+    },
+    {
+      "name": "recovery-data-tools",
+      "path": "recovery-data-tools",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/recovery-data-tools",
+      "entries": [
+        {
+          "title": "Recovery Data Tools — seven Linux-tested MIT source previews",
+          "path": "recovery-data-tools/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/recovery-data-tools/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/recovery-data-tools/README.md",
+          "source_bytes": 4705,
+          "source_sha256": "2bb2ffbde7e0345a78823a7d82ea3a5c7ae7e89e3d1e35322ba5eb4e03108464"
+        }
+      ]
+    },
+    {
+      "name": "offline-handshake-review",
+      "path": "offline-handshake-review",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/offline-handshake-review",
+      "entries": [
+        {
+          "title": "Offline Handshake Review — experimental, non-authorizing",
+          "path": "offline-handshake-review/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/offline-handshake-review/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/offline-handshake-review/README.md",
+          "source_bytes": 4722,
+          "source_sha256": "4525a59f704e03b3ddce1fb16ed40b6870e99319a1c7100c17717855d32da926"
+        }
+      ]
+    },
+    {
+      "name": "sf-api-application",
+      "path": "sf-api-application",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/sf-api-application",
+      "entries": [
+        {
+          "title": "SF API Application — research preview, production locked",
+          "path": "sf-api-application/README.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/sf-api-application/README.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/sf-api-application/README.md",
+          "source_bytes": 4130,
+          "source_sha256": "d5045936ab971a53ea4b37f17dd8c433b97d73d56c0ccfc29298770955de9614"
+        }
+      ]
+    },
+    {
+      "name": "agentic-control",
+      "path": "agentic-control",
+      "browse_url": "https://github.com/alia-june/ready-made-tools/tree/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/agentic-control",
+      "entries": [
+        {
+          "title": "Barrier Agentic Control v0.19 — isolated research only",
+          "path": "agentic-control/HOWTO.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/agentic-control/HOWTO.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/agentic-control/HOWTO.md",
+          "source_bytes": 28477,
+          "source_sha256": "a3d447f3d89e5d830035112a6915e0a56630c56e82b46d9aeb40dff372bf86d6"
+        },
+        {
+          "title": "Barrier Agentic Control R5 — isolated research only",
+          "path": "agentic-control/reductive-r5/HOWTO.md",
+          "url": "https://github.com/alia-june/ready-made-tools/blob/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/agentic-control/reductive-r5/HOWTO.md",
+          "raw_text_url": "https://raw.githubusercontent.com/alia-june/ready-made-tools/755fbc0a98f2d547a153f5fdeaa61d95e8380e7b/agentic-control/reductive-r5/HOWTO.md",
+          "source_bytes": 29752,
+          "source_sha256": "ea6ac6057d0d014e2c8c480021030db8d2e88a8adc7bf610ea881549ed670431"
+        }
+      ]
+    }
+  ]
+}

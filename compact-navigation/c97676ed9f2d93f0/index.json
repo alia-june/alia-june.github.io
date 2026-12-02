@@ -1,0 +1,17 @@
+{
+  "schema": "account-compact-navigation/1",
+  "owner": "alia-june",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://alia-june.github.io/repository-navigation.json",
+  "repository_count": 7,
+  "source_verification": "Compare source_bytes and source_sha256 before relying on a raw file. Entries without these fields are navigation only.",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://alia-june.github.io/compact-navigation/c97676ed9f2d93f0/page-01.json",
+      "bytes": 2957,
+      "sha256": "59979cdfc833bde037a66eff9a78d1f756d09c2dc210381d55d1f765c69d3f60"
+    }
+  ]
+}

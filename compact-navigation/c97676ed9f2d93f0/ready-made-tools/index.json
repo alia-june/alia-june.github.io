@@ -1,0 +1,37 @@
+{
+  "schema": "repository-navigation-compact/1",
+  "repository": "alia-june/ready-made-tools",
+  "revision": "755fbc0a98f2d547a153f5fdeaa61d95e8380e7b",
+  "max_navigation_bytes": 8192,
+  "mode": "REFERENCE_ONLY",
+  "full_map": "https://alia-june.github.io/repositories/ready-made-tools/index.json",
+  "pages": [
+    {
+      "page": 1,
+      "url": "https://alia-june.github.io/compact-navigation/c97676ed9f2d93f0/ready-made-tools/page-01.json",
+      "bytes": 8049,
+      "sha256": "b3a2d7db65d4efca6d4625d313211fda238934e0cd3074e674273cfc73d76aa2",
+      "area_paths": [
+        ".",
+        "image-data-transformation-tools",
+        "lattice-image-data-adapter",
+        "code-lexigraph",
+        "nlp-offline-interpreter",
+        "recovery-data-tools",
+        "offline-handshake-review",
+        "sf-api-application",
+        "agentic-control"
+      ]
+    },
+    {
+      "page": 2,
+      "url": "https://alia-june.github.io/compact-navigation/c97676ed9f2d93f0/ready-made-tools/page-02.json",
+      "bytes": 1787,
+      "sha256": "aa41c7e2dd85f952dc547f2b13a31ae0a69992eeb833fb2278e1760d2955a769",
+      "area_paths": [
+        "ready-made-mocks",
+        "examples"
+      ]
+    }
+  ]
+}
