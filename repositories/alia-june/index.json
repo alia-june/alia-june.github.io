@@ -1,0 +1,20 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/alia-june",
+  "repository_url": "https://github.com/alia-june/alia-june",
+  "revision": "d0ce14291a2d990b2fc2a18eb19bfcdcaa675919",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "GitHub profile source",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/alia-june/blob/d0ce14291a2d990b2fc2a18eb19bfcdcaa675919/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/alia-june/d0ce14291a2d990b2fc2a18eb19bfcdcaa675919/README.md",
+      "source_bytes": 1554,
+      "source_sha256": "63911b3842d69136a64504aa258b7564ad11ea44aafe50d28eb56a241b7e51ff"
+    }
+  ],
+  "areas": []
+}

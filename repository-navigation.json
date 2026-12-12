@@ -4,8 +4,8 @@
   "mode": "REFERENCE_ONLY",
   "research_catalog": "https://alia-june.github.io/research-index.json",
   "machine_doorway": "https://alia-june.github.io/machine-doorway.json",
-  "coverage": "All public repositories on this account; each repository map lists selected public sub-areas and source entries.",
-  "repository_count": 7,
+  "coverage": "11 of 11 public repositories are in the research maps as of 12 December 2026. Routes select entry points, not every branch, release, or file. Earlier routes keep their recorded revisions.",
+  "repository_count": 11,
   "repositories": [
     {
       "repository": "alia-june/ethical-and-intellectual-theory",
@@ -55,6 +55,34 @@
       "repository_url": "https://github.com/alia-june/ready-made-tools",
       "revision": "755fbc0a98f2d547a153f5fdeaa61d95e8380e7b",
       "map_url": "https://alia-june.github.io/repositories/ready-made-tools/index.json"
+    },
+    {
+      "repository": "alia-june/BRACE",
+      "title": "BRACE",
+      "repository_url": "https://github.com/alia-june/BRACE",
+      "revision": "a77dbab3903e377991e8056ff8297380ccdf6e14",
+      "map_url": "https://alia-june.github.io/repositories/brace/index.json"
+    },
+    {
+      "repository": "alia-june/hardwall-registry",
+      "title": "Hardwall Registry",
+      "repository_url": "https://github.com/alia-june/hardwall-registry",
+      "revision": "627bf241eee4511cfa3588189c622bcef309f4e0",
+      "map_url": "https://alia-june.github.io/repositories/hardwall-registry/index.json"
+    },
+    {
+      "repository": "alia-june/tool-up",
+      "title": "Tool-Up: capabilities",
+      "repository_url": "https://github.com/alia-june/tool-up",
+      "revision": "d83b700d928182247805c7b94976a3a5f4ea240a",
+      "map_url": "https://alia-june.github.io/repositories/tool-up/index.json"
+    },
+    {
+      "repository": "alia-june/alia-june",
+      "title": "Field Notes",
+      "repository_url": "https://github.com/alia-june/alia-june",
+      "revision": "d0ce14291a2d990b2fc2a18eb19bfcdcaa675919",
+      "map_url": "https://alia-june.github.io/repositories/alia-june/index.json"
     }
   ]
 }

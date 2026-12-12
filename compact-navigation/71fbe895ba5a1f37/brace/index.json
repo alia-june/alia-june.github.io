@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/BRACE",
+  "repository_url": "https://github.com/alia-june/BRACE",
+  "revision": "a77dbab3903e377991e8056ff8297380ccdf6e14",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Research overview",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/BRACE/a77dbab3903e377991e8056ff8297380ccdf6e14/README.md",
+      "source_bytes": 8832,
+      "source_sha256": "0f87dd011cce60128f80dbada512c64fba5587027d2ffca8224a704fa47c38a2"
+    },
+    {
+      "title": "Walkthrough",
+      "path": "HOWTO.md",
+      "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/HOWTO.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/BRACE/a77dbab3903e377991e8056ff8297380ccdf6e14/HOWTO.md",
+      "source_bytes": 9613,
+      "source_sha256": "17004625960f7fabf11af12de135675e0f467755bb401e5f808fd9aca6abfaea"
+    },
+    {
+      "title": "Production boundary",
+      "path": "PRODUCTION_GATE.md",
+      "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/PRODUCTION_GATE.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/BRACE/a77dbab3903e377991e8056ff8297380ccdf6e14/PRODUCTION_GATE.md",
+      "source_bytes": 565,
+      "source_sha256": "16008c5ec3ef45f576ce468240d953b97883001b8956d8bea194810fc8d9d2db"
+    }
+  ],
+  "areas": []
+}

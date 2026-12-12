@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/hardwall-registry",
+  "repository_url": "https://github.com/alia-june/hardwall-registry",
+  "revision": "627bf241eee4511cfa3588189c622bcef309f4e0",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Overview",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/hardwall-registry/627bf241eee4511cfa3588189c622bcef309f4e0/README.md",
+      "source_bytes": 13474,
+      "source_sha256": "656f276963b4363825b788fbc9b9aa995878a298bda35f5ad1a9214b7d2203ff"
+    },
+    {
+      "title": "Worked example",
+      "path": "HOWTO.md",
+      "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/HOWTO.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/hardwall-registry/627bf241eee4511cfa3588189c622bcef309f4e0/HOWTO.md",
+      "source_bytes": 11983,
+      "source_sha256": "7b738d8c0da45382b83d79e2533fbe22b65a12b5b4341e4b45a3d2b428c4598b"
+    },
+    {
+      "title": "Limitations",
+      "path": "LIMITATIONS.md",
+      "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/LIMITATIONS.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/hardwall-registry/627bf241eee4511cfa3588189c622bcef309f4e0/LIMITATIONS.md",
+      "source_bytes": 969,
+      "source_sha256": "8d98aa492c7fd1d16de4ed58d26df9863f93cca542f05ca3b1d3628c66a468ac"
+    }
+  ],
+  "areas": []
+}

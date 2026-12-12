@@ -48,7 +48,11 @@
     footer { padding-block: 2.5rem 3rem; color: var(--muted); font-size: 1rem; }
     @media (max-width: 44rem) { .project { grid-template-columns: 1fr; gap: .75rem; padding-inline: 0; } .wrap { width: min(72rem, 100% - 2rem); } .masthead { padding-block: 1.3rem; } }
     @media (forced-colors: active) { .project { border-color: CanvasText; } a:focus-visible { outline-color: Highlight; } }
-  </style>
+
+#reading-trail{margin-block:2rem;padding:1.2rem;border:1px solid currentColor;border-radius:8px;overflow-wrap:anywhere}
+#reading-trail ol{padding-inline-start:1.35rem}
+#reading-trail li+li{margin-block-start:.7rem}
+</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,7 +73,7 @@
   <div class="wrap">
     <header class="masthead">
       <span class="brand">alia-june</span>
-      <nav aria-label="Site navigation"><a href="research.html">Research map</a> · <a href="machine.html">Machine index</a> · <a href="https://github.com/alia-june">GitHub</a></nav>
+      <nav aria-label="Site navigation"><a href="research.html">Research map</a> · <a href="machine.html">Machine index</a> · <a href="https://github.com/alia-june">GitHub</a><a href="#reading-trail">Start here</a></nav>
     </header>
     <main>
       <div class="intro">
@@ -110,7 +114,16 @@
         <p><a href="research-index.json">Machine-readable public catalog</a> · <a href="https://github.com/alia-june/alia-june.github.io">Website source and maintenance notes</a></p>
         <p class="meta">Catalog links checked: 30 November 2026. Verify the current revision in the linked repository before reliance.</p>
       </section>
-    <section class="section"><h2>29 November catalog highlights</h2><p>7 public repositories in that edition. <a href="research.html">Read the complete dated research map</a>.</p><ul><li><a href="https://github.com/alia-june/ready-made-tools">Ready-Made Tools</a></li><li><a href="https://github.com/alia-june/xOSG-Orchestration">xOSG Orchestration</a> — Bounded orchestration research and independently scoped components</li></ul><p>The current proposed xOSG-1 profile is the ordered seven-gate model (25 November 2026 erratum). Older five/six-gate texts retain their historical or project-local scope. Gate Zero is theoretical; publication does not adopt the profile or clear production or Alpha-Lock. The 2,084-case signed-fixture model is bounded research; 11 proof obligations and 14 UNKNOWNs remain open.</p><p><a href="https://github.com/alia-june/ethical-and-intellectual-theory/blob/fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae/blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md">Pinned proposed seven-gate contract</a> · <a href="snapshots/research-index-2026-11-28.json">Previous structured snapshot</a></p></section></main>
+    <section class="section"><h2>29 November catalog highlights</h2><p>7 public repositories in that edition. <a href="research.html">Open the current research map</a>.</p><ul><li><a href="https://github.com/alia-june/ready-made-tools">Ready-Made Tools</a></li><li><a href="https://github.com/alia-june/xOSG-Orchestration">xOSG Orchestration</a> — Bounded orchestration research and independently scoped components</li></ul><p>The current proposed xOSG-1 profile is the ordered seven-gate model (25 November 2026 erratum). Older five/six-gate texts retain their historical or project-local scope. Gate Zero is theoretical; publication does not adopt the profile or clear production or Alpha-Lock. The 2,084-case signed-fixture model is bounded research; 11 proof obligations and 14 UNKNOWNs remain open.</p><p><a href="https://github.com/alia-june/ethical-and-intellectual-theory/blob/fa1de43c27557c9f4e277d8dd6fbd9fc96a46cae/blue-prints/gates/xOSG-1_OPERATIONS_CONTRACT.md">Pinned proposed seven-gate contract</a> · <a href="snapshots/research-index-2026-11-28.json">Previous structured snapshot</a></p></section>
+<section id="reading-trail" aria-labelledby="reading-trail-title">
+  <h2 id="reading-trail-title">What survives a change?</h2>
+  <p>These two collections ask what must survive when something changes form: a recovered file, a reconstruction of an image, or a reading of an authored work.</p>
+  <p>Start here for the theory and architecture: what evidence supports, how a design becomes inspectable, and what must survive a transformation.</p>
+  <ol><li><strong><a href="https://github.com/alia-june/ready-made-tools/tree/main/sf-api-application/observational-ambiguity">One report, two histories</a></strong><br>Two different histories can yield the same report. The synthetic example shows why a matching report need not settle what happened.</li><li><strong><a href="https://github.com/alia-june/ready-made-tools/tree/main/workspace-evidence-tools/verified-byte-assembly">One artifact, checked against its source</a></strong><br>Check whether supplied chunks reconstruct the expected bytes. A match does not establish who collected the chunks or whether the capture was complete.</li><li><strong><a href="https://github.com/dastardlyrat/textual-study-kit/tree/main/published-fingerprints/twin-suns">One work, two readings</a></strong><br>Twin Suns can be studied as a complete hybrid manuscript or as a provisional literary selection. Both profiles refer to the same source edition and have separate limits and rights.</li></ol>
+  <p>These are related research examples, not a shared runtime. Each project keeps its own permissions, evidence and release status.</p>
+  <p><a href="/research.html#coverage">Repository coverage</a> · <a href="/machine.html">Machine index</a> · <a href="https://dastardlyrat.github.io/#reading-trail">Across to Field Station</a></p>
+</section>
+</main>
     <footer>Source, documentation, and project-specific validation are available in each repository. The website is a static navigation surface, not a runtime or authorization authority.<p><a href="/sitemap.xml">XML sitemap</a></p></footer>
   </div>
 </body>

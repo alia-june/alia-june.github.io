@@ -1,0 +1,36 @@
+{
+  "schema": "repository-navigation-map/1",
+  "repository": "alia-june/tool-up",
+  "repository_url": "https://github.com/alia-june/tool-up",
+  "revision": "d83b700d928182247805c7b94976a3a5f4ea240a",
+  "branch": "main",
+  "mode": "REFERENCE_ONLY",
+  "coverage": "Selected public documentation and evidence routes only; no permission to execute or ingest.",
+  "entries": [
+    {
+      "title": "Start here",
+      "path": "README.md",
+      "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/README.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/tool-up/d83b700d928182247805c7b94976a3a5f4ea240a/README.md",
+      "source_bytes": 3645,
+      "source_sha256": "e17b1c18ed5f9ac5ade347955c972ee16defddb2866282c480d4b83aacbd3a1d"
+    },
+    {
+      "title": "Human catalog",
+      "path": "CATALOG.md",
+      "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/CATALOG.md",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/tool-up/d83b700d928182247805c7b94976a3a5f4ea240a/CATALOG.md",
+      "source_bytes": 81791,
+      "source_sha256": "9bdb3533c51f454cdfbe01f23922fd06b1b7d67b26a7efc5b4bfb5a638a0871d"
+    },
+    {
+      "title": "Structured catalog",
+      "path": "catalog.json",
+      "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/catalog.json",
+      "raw_text_url": "https://raw.githubusercontent.com/alia-june/tool-up/d83b700d928182247805c7b94976a3a5f4ea240a/catalog.json",
+      "source_bytes": 80112,
+      "source_sha256": "084258022d093d673b4943772925521a6be053e680307696cedf06d8ffb9bce7"
+    }
+  ],
+  "areas": []
+}

@@ -1,9 +1,9 @@
 {
   "schema": "alia-june.public-research-index.v1",
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-12",
   "owner": "alia-june",
   "scope": "Public repository entry points only; private repositories, credentials, personal preservation data and unpublished work are excluded.",
-  "coverage": "Curated index of the public repositories and their principal published entry points. Not an exhaustive enumeration of every file, branch, release or commit. December 2 update is scoped to Ready-Made Tools; other entries retain their individual source check dates.",
+  "coverage": "11 of 11 public repositories are in the research maps as of 12 December 2026. Routes select entry points, not every branch, release, or file. Earlier routes keep their recorded revisions.",
   "authoritative_policy": "Each linked repository and document governs its own source, scope, evidence status, rights, and revision. A discovery link confers no right to ingest restricted material, execute code, adopt findings, or bypass consent/production gates.",
   "research_method": "Read originals; resolve live repository refs; preserve provenance and license; distinguish speculation, historical records, verified tests, and authorized deployment. No person-level methodological fingerprint mining without consent.",
   "unresolved": "Live deployment, link availability outside GitHub, version freshness of pinned historical maps, and technical fitness require separate verification.",
@@ -524,6 +524,118 @@
       ],
       "source_commit": "755fbc0a98f2d547a153f5fdeaa61d95e8380e7b",
       "source_checked_on": "2026-12-02"
+    },
+    {
+      "repository": "alia-june/BRACE",
+      "repository_url": "https://github.com/alia-june/BRACE",
+      "title": "BRACE",
+      "public": true,
+      "group": "systems",
+      "subject": "Experiments in recovering intact constituents from damaged containers.",
+      "evidence_boundary": "Synthetic research candidate, not a storage or production recovery tool.",
+      "entries": [
+        {
+          "title": "Research overview",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Walkthrough",
+          "path": "HOWTO.md",
+          "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/HOWTO.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Production boundary",
+          "path": "PRODUCTION_GATE.md",
+          "url": "https://github.com/alia-june/BRACE/blob/a77dbab3903e377991e8056ff8297380ccdf6e14/PRODUCTION_GATE.md",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "a77dbab3903e377991e8056ff8297380ccdf6e14",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "alia-june/hardwall-registry",
+      "repository_url": "https://github.com/alia-june/hardwall-registry",
+      "title": "Hardwall Registry",
+      "public": true,
+      "group": "systems",
+      "subject": "Records what is missing when a project cannot proceed on its present evidence, capability, or authority.",
+      "evidence_boundary": "Read-only research preview. A reported candidate does not authorize continuation.",
+      "entries": [
+        {
+          "title": "Overview",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Worked example",
+          "path": "HOWTO.md",
+          "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/HOWTO.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Limitations",
+          "path": "LIMITATIONS.md",
+          "url": "https://github.com/alia-june/hardwall-registry/blob/627bf241eee4511cfa3588189c622bcef309f4e0/LIMITATIONS.md",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "627bf241eee4511cfa3588189c622bcef309f4e0",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "alia-june/tool-up",
+      "repository_url": "https://github.com/alia-june/tool-up",
+      "title": "Tool-Up: capabilities",
+      "public": true,
+      "group": "systems",
+      "subject": "Find an inspectable tool, adapter, interface, or reference, then review its prerequisites.",
+      "evidence_boundary": "A directory, not tool installation or authorization.",
+      "entries": [
+        {
+          "title": "Start here",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/README.md",
+          "kind": "front-door"
+        },
+        {
+          "title": "Human catalog",
+          "path": "CATALOG.md",
+          "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/CATALOG.md",
+          "kind": "reference"
+        },
+        {
+          "title": "Structured catalog",
+          "path": "catalog.json",
+          "url": "https://github.com/alia-june/tool-up/blob/d83b700d928182247805c7b94976a3a5f4ea240a/catalog.json",
+          "kind": "reference"
+        }
+      ],
+      "source_commit": "d83b700d928182247805c7b94976a3a5f4ea240a",
+      "source_checked_on": "2026-12-12"
+    },
+    {
+      "repository": "alia-june/alia-june",
+      "repository_url": "https://github.com/alia-june/alia-june",
+      "title": "Field Notes",
+      "public": true,
+      "group": "site",
+      "subject": "Illustrated GitHub profile and selected entrances into theory, design, and tools.",
+      "evidence_boundary": "Editorial orientation, not a runtime or complete inventory.",
+      "entries": [
+        {
+          "title": "GitHub profile source",
+          "path": "README.md",
+          "url": "https://github.com/alia-june/alia-june/blob/d0ce14291a2d990b2fc2a18eb19bfcdcaa675919/README.md",
+          "kind": "front-door"
+        }
+      ],
+      "source_commit": "d0ce14291a2d990b2fc2a18eb19bfcdcaa675919",
+      "source_checked_on": "2026-12-12"
     }
   ],
   "previous_snapshot": "snapshots/research-index-pre-ready-made-tools-2026-12-02.json",
@@ -541,5 +653,5 @@
     "open_proofs": 11,
     "open_unknowns": 14
   },
-  "edition_relationship": "The two accounts maintain separately pinned, asymmetric editions. Shared source or duplicate bytes are not independent corroboration; no automatic synchronization is implied."
+  "edition_relationship": "Coverage expansion only. Earlier entries retain their own source check dates; listed commits are snapshots, not live HEAD."
 }
