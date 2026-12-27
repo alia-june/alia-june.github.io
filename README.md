@@ -1,3 +1,5 @@
+# Field Notes: Public Research and Software Directory
+
 # alia-june.github.io — Public Research Directory
 
 Static, public, source-first navigation for the public alia-june GitHub projects.
